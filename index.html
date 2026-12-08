@@ -84,7 +84,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <h1 data-i18n="hero.h1">The classic Monster Hunter games, running natively on PC.</h1>
-        <p class="lede" data-i18n="hero.sub">MHForever is a multi-game platform of unofficial native PC ports made by static recompilation. Currently playable: Freedom Unite (EU, NA and JP) and Monster Hunter Freedom (EU, NA and JP). More games are planned.</p>
+        <p class="lede" data-i18n="hero.sub">MHForever is a multi-game platform of unofficial native PC ports made by static recompilation. Currently playable: Freedom Unite (EU, NA and JP) and Monster Hunter Freedom (EU, NA and JP), with 4 Ultimate (3DS, EU and NA) in preview. More games are planned.</p>
         <div class="cta-row">
           <a class="btn primary dl-win" id="dl" href="https://github.com/Mango77x/MHForever/releases/latest" rel="noopener">
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
@@ -102,7 +102,7 @@
         </div>
         <ul class="chips">
           <li class="chip ok" data-i18n="hero.chip1">Two games playable</li>
-          <li class="chip" data-i18n="hero.chip2">MHFU: EU, NA, JP · MHF1: EU, NA, JP</li>
+          <li class="chip" data-i18n="hero.chip2">MHFU: EU, NA, JP · MHF1: EU, NA, JP · 4U: EU, NA</li>
           <li class="chip" data-i18n="hero.chip5">Online multiplayer</li>
           <li class="chip" id="ver" data-i18n="hero.chip3">Latest release on GitHub</li>
         </ul>
@@ -210,9 +210,9 @@
           <div class="cover"><span class="ph"><img src="img/icon-128.png" alt="" width="40" height="40"><b>Monster Hunter 3 Ultimate</b></span><img class="art" src="img/covers/mh3u.jpg" alt="Monster Hunter 3 Ultimate cover" loading="lazy"></div>
           <div class="over"><span class="gname">Monster Hunter 3 Ultimate</span><span class="gmeta">3DS / Wii U &middot; <span data-i18n="games.first">First released</span> 2011</span><span class="gmeta"><span data-i18n="games.reg">Released in</span> JP · NA · EU</span><span class="gstat"><i class="sdot"></i><span data-i18n="games.s.none">Not implemented</span></span></div>
         </li>
-        <li class="game" data-status="none" data-id="mh4u" tabindex="0">
+        <li class="game" data-status="partial" data-id="mh4u" tabindex="0">
           <div class="cover"><span class="ph"><img src="img/icon-128.png" alt="" width="40" height="40"><b>Monster Hunter 4 Ultimate</b></span><img class="art" src="img/covers/mh4u.jpg" alt="Monster Hunter 4 Ultimate cover" loading="lazy"></div>
-          <div class="over"><span class="gname">Monster Hunter 4 Ultimate</span><span class="gmeta">3DS &middot; <span data-i18n="games.first">First released</span> 2013</span><span class="gmeta"><span data-i18n="games.reg">Released in</span> JP · NA · EU</span><span class="gstat"><i class="sdot"></i><span data-i18n="games.s.none">Not implemented</span></span></div>
+          <div class="over"><span class="gname">Monster Hunter 4 Ultimate</span><span class="gmeta">3DS &middot; <span data-i18n="games.first">First released</span> 2013</span><span class="gmeta"><span data-i18n="games.reg">Released in</span> JP · NA · EU</span><span class="gmeta gsup"><span data-i18n="games.mh4usup">Preview: playable in the EU (CTR-P-BFGP) and NA (CTR-P-BFGE) releases, version 1.0, from a decrypted cartridge image (.cci). Offline for now.</span></span><span class="gstat"><i class="sdot partial"></i><span data-i18n="games.s.mh4u">Preview (EU, NA)</span></span></div>
         </li>
         <li class="game" data-status="none" data-id="mhgu" tabindex="0">
           <div class="cover"><span class="ph"><img src="img/icon-128.png" alt="" width="40" height="40"><b>Monster Hunter Generations Ultimate</b></span><img class="art" src="img/covers/mhgu.jpg" alt="Monster Hunter Generations Ultimate cover" loading="lazy"></div>
@@ -235,7 +235,7 @@
           <li><button type="button" class="step on" data-step="1" aria-current="step">
             <span class="n">1</span><span class="t"><b data-i18n="how.s1h">Download and unzip</b><i data-i18n="how.s1p">Get the file for your system from the Releases page (zip for Windows, tar.gz for Linux) and unpack it anywhere.</i></span></button></li>
           <li><button type="button" class="step" data-step="2">
-            <span class="n">2</span><span class="t"><b data-i18n="how.s2h">Add your copy</b><i data-i18n="how.s2p">Open MHForever.exe and choose your own .iso of Freedom Unite (or Portable 2nd G), or Monster Hunter Freedom (MHF1, Monster Hunter Portable in Japan). Use a plain, uncompressed image of your UMD.</i></span></button></li>
+            <span class="n">2</span><span class="t"><b data-i18n="how.s2h">Add your copy</b><i data-i18n="how.s2p">Open MHForever.exe and choose your own .iso of Freedom Unite (or Portable 2nd G), or Monster Hunter Freedom (MHF1, Monster Hunter Portable in Japan). Use a plain, uncompressed image of your UMD. For 4 Ultimate, choose a decrypted .cci of your cartridge.</i></span></button></li>
           <li><button type="button" class="step" data-step="3">
             <span class="n">3</span><span class="t"><b data-i18n="how.s3h">Let it check and prepare</b><i data-i18n="how.s3p">The launcher verifies your copy and prepares what the game needs on your PC. It can also keep a copy of the image in its own folder.</i></span></button></li>
           <li><button type="button" class="step" data-step="4">
@@ -368,6 +368,7 @@
         <li class="done"><span class="dot"></span><div><b data-i18n="rm.a">PSP runtime and recompiler</b><span class="tag" data-i18n="rm.done">Done</span></div></li>
         <li class="done"><span class="dot"></span><div><b data-i18n="rm.j">Windows and Linux releases</b><span class="tag" data-i18n="rm.done">Done</span></div></li>
         <li class="done"><span class="dot"></span><div><b data-i18n="rm.o">Freedom Unite and Freedom playable</b><span class="tag" data-i18n="rm.done">Done</span></div></li>
+        <li class="now"><span class="dot"></span><div><b data-i18n="rm.r">4 Ultimate (3DS), in preview</b><span class="tag" data-i18n="rm.now">In progress</span></div></li>
         <li><span class="dot"></span><div><b data-i18n="rm.h2">More games of the series, on PSP and beyond</b><span class="tag" data-i18n="rm.plan">Planned</span></div></li>
       </ol>   </div>
   </section>
@@ -380,8 +381,8 @@
         <p class="lede" data-i18n="faq.p">Short answers to what people ask first.</p>
       </div>
       <div class="faq">
-        <details><summary data-i18n="faq.q1">Do I need to own the game?</summary><p data-i18n="faq.a1">Yes. MHForever requires your own legitimate copy of Freedom Unite (or Portable 2nd G), or Monster Hunter Freedom (or Portable). No game assets are included or downloaded.</p></details>
-        <details><summary data-i18n="faq.q2">Which version works?</summary><p data-i18n="faq.a2">MHForever supports Freedom Unite for PSP in its European (ULES01213), North American (ULUS10391) and Japanese (Monster Hunter Portable 2nd G, ULJM05500) releases. The Japanese release also works patched with FUComplete. It also supports Monster Hunter Freedom (MHF1) in its European (ULES00318), North American (ULUS10084) and Japanese (Monster Hunter Portable, ULJM05066) releases, including the Freedom DX v1.8.6 patch. Add your game copies and choose which one to play in the Library.</p></details>
+        <details><summary data-i18n="faq.q1">Do I need to own the game?</summary><p data-i18n="faq.a1">Yes. MHForever requires your own legitimate copy of Freedom Unite (or Portable 2nd G), Monster Hunter Freedom (or Portable), or 4 Ultimate. No game assets are included or downloaded.</p></details>
+        <details><summary data-i18n="faq.q2">Which version works?</summary><p data-i18n="faq.a2">MHForever supports Freedom Unite for PSP in its European (ULES01213), North American (ULUS10391) and Japanese (Monster Hunter Portable 2nd G, ULJM05500) releases. The Japanese release also works patched with FUComplete. It also supports Monster Hunter Freedom (MHF1) in its European (ULES00318), North American (ULUS10084) and Japanese (Monster Hunter Portable, ULJM05066) releases, including the Freedom DX v1.8.6 patch. 4 Ultimate (3DS) is in preview in its European (CTR-P-BFGP) and North American (CTR-P-BFGE) releases, version 1.0 without the 1.1 update, from a decrypted cartridge image. Add your game copies and choose which one to play in the Library.</p></details>
         <details><summary data-i18n="faq.q3">Is this an emulator?</summary><p data-i18n="faq.a3">No. The game's program is recompiled into native PC code and the console's system services are re-implemented. You get a normal Windows or Linux program.</p></details>
         <details><summary data-i18n="faq.q4">Is it legal?</summary><p data-i18n="faq.a4">MHForever contains no Capcom or Sony code or assets and asks you to use your own copy. It is not affiliated with Capcom or Sony. This is not legal advice, and laws differ by country.</p></details>
         <details><summary data-i18n="faq.q5">Can I play online with friends?</summary><p data-i18n="faq.a5">Online multiplayer is fully implemented and active in Freedom Unite and Freedom. In the launcher, open Settings → Online and pick a server: you meet other players in the game's own Gathering Hall and take quests together, including PPSSPP players. You can add friends by code, see who is online, send invites, join in one click and use private rooms with a code. Other players never see your address.</p></details>
