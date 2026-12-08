@@ -405,7 +405,6 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 @media (prefers-reduced-motion: reduce) { .game, .game .over { transition: none; } }
 .game[data-status="partial"] .cover, .game[data-status="full"] .cover { background: linear-gradient(160deg, #3a2a1a, #17120f 70%); border-color: rgba(242, 165, 65, 0.45); }
 .game[data-status="partial"] .ph b, .game[data-status="full"] .ph b { color: var(--accent); }
-.gsup { color: var(--accent); }
 
 
 /* ------------------------------------------------------------ project status + live release notes */
