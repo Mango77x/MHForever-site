@@ -100,7 +100,7 @@ h3 { font-weight: 600; font-size: 1.15rem; letter-spacing: -0.01em; }
   border-bottom: 1px solid var(--line);
 }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: rgba(11, 12, 16, 0.9); }
-.nav-in { display: flex; align-items: center; gap: 20px; height: 64px; }
+.nav-in { display: flex; align-items: center; gap: 20px; height: 64px; max-width: 1360px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 .brand img { border-radius: 11px; }
 .brand b { font-family: var(--display); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
@@ -303,6 +303,10 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 
 /* ---------------------------------------------------------------- responsive */
 
+/* Between these widths the links fit only if the star button keeps its icon alone (its name stays for screen readers). */
+@media (min-width: 1261px) and (max-width: 1400px) {
+  .nav-end [data-i18n="nav.star"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
 @media (max-width: 1260px) {
   .links { display: none; }
 }
