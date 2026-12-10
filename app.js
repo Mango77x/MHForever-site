@@ -1,5 +1,5 @@
 /* MHForever site: language switch, launcher walkthrough, frame-rate demo, release version.
-   The page reads fine without this script. English text lives in the HTML; Spanish is below. */
+   The page reads fine without this script. English text lives in the HTML; Spanish and Japanese are below. */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -11,11 +11,10 @@
   var ES = {
     'nav.project': 'Proyecto', 'nav.games': 'Juegos', 'nav.how': 'Cómo funciona', 'nav.fps': 'Fotogramas', 'nav.status': 'Actividad',
     'nav.roadmap': 'Hoja de ruta', 'nav.faq': 'Preguntas', 'nav.star': 'Estrella en GitHub',
-    'hero.h1': 'Los Monster Hunter clásicos, ejecutándose de forma nativa en PC.',
-    'hero.sub': 'MHForever es una plataforma multijuego de ports nativos no oficiales creados mediante recompilación estática. Actualmente puedes jugar a Freedom Unite (EU, NA y JP), Monster Hunter Freedom (EU, NA y JP) y Monster Hunter Freedom 2 (EU y NA), y 4 Ultimate (3DS, EU y NA) y 4G (3DS, JP) están en preview. Hay más títulos planeados.',
+    'hero.h1': 'Los Monster Hunter clásicos, ejecutándose de forma nativa en PC y Android.',
+    'hero.sub': 'MHForever es una plataforma multijuego de ports nativos no oficiales creados mediante recompilación estática, para Windows, Linux y, en preview, Android. Actualmente puedes jugar a Freedom Unite (EU, NA y JP), Monster Hunter Freedom (EU, NA y JP) y Monster Hunter Freedom 2 (EU y NA), y 4 Ultimate (3DS, EU y NA) y 4G (3DS, JP) están en preview en PC. Hay más títulos planeados.',
     'hero.cta1': 'Descargar para Windows', 'hero.cta2': 'Ver en GitHub',
-    'hero.chip1': 'Dos juegos jugables', 'hero.chip2': 'MHFU: EU, NA, JP · MHF1: EU, NA, JP · 4U: EU, NA', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
-    'hero.chip4': 'Código abierto, GPL-3.0',
+    'hero.chip1': 'Tres juegos jugables', 'hero.chip2': 'Windows · Linux · Android', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
     'hero.note': 'Necesitas tu propia copia del juego. No se incluye ni se descarga ningún archivo del juego.',
     'mock.home': 'Inicio', 'mock.welcome': 'Bienvenido', 'mock.h': 'Trae tu juego.',
     'mock.p': 'Añade tu propia copia y juégala de forma nativa en PC.', 'mock.add': 'Añadir mi copia',
@@ -24,84 +23,56 @@
     'mock.c2': 'Juego preparado en este PC', 'mock.c3': 'No se sube nada', 'mock.s4p': 'Edición europea, ULES01213',
     'mock.play': 'Jugar',
     'what.h': 'Un programa nativo, no un emulador',
-    'what.p': 'El código del juego se traduce de antemano a código nativo de PC y los servicios del sistema de la consola se reimplementan. El resultado es un programa normal de Windows o Linux que ejecuta el juego directamente, con un launcher moderno alrededor.',
+    'what.p': 'El código del juego se traduce de antemano a código nativo y los servicios del sistema de la consola se reimplementan. El resultado es un programa normal de Windows, Linux o Android que ejecuta el juego directamente, con un launcher moderno alrededor.',
     'what.r1h': 'Nativo, no emulado',
     'what.r1p': 'No hay ningún emulador en medio. Por eso son prácticas las resoluciones altas y cualquier mando. El multijugador en línea está plenamente implementado y operativo en Freedom Unite y en Freedom.',
     'what.r2h': 'Tu copia, tus archivos',
-    'what.r2p': 'MHForever nunca incluye ni descarga recursos del juego. Todo se lee de la imagen de disco que tú aportas, y tus partidas guardadas se quedan en tu ordenador.',
-    'what.r3h': 'Hecho para crecer',
-    'what.r3p': 'Cada juego es un módulo sobre un runtime común. Actualmente MHForever admite Freedom Unite en sus ediciones EU, NA y JP, además de Monster Hunter Freedom en su edición EU. Hay más títulos planeados.',
+    'what.r2p': 'MHForever nunca incluye ni descarga recursos del juego. Todo se lee de la imagen de disco que tú aportas, y tus partidas guardadas se quedan en tu dispositivo.',
     'how.h': 'De tu imagen de disco a jugar', 'how.p': 'Cuatro pasos, todos dentro del launcher. Sin herramientas de desarrollo.',
-    'how.s1h': 'Descarga y descomprime', 'how.s1p': 'Baja de la página de Releases el archivo de tu sistema (zip para Windows, tar.gz para Linux) y descomprímelo donde quieras.',
-    'how.s2h': 'Añade tu copia', 'how.s2p': 'Abre MHForever.exe y elige tu propio .iso de Freedom Unite (o de Portable 2nd G), de Monster Hunter Freedom (MHF1, Monster Hunter Portable en Japón) o de Monster Hunter Freedom 2. Usa una imagen normal y sin comprimir de tu UMD. Para 4 Ultimate o 4G, elige una imagen .cci descifrada de tu cartucho.',
-    'how.s3h': 'Deja que lo compruebe y lo prepare', 'how.s3p': 'El launcher verifica tu copia y prepara en tu PC lo que el juego necesita. También puede guardar una copia de la imagen en su propia carpeta.',
-    'how.s4h': 'Pulsa Jugar', 'how.s4p': 'Los mandos funcionan sin configurar y hay teclas por defecto para teclado.',
+    'how.s1h': 'Descarga y descomprime', 'how.s1p': 'Baja de la página de Releases el archivo de tu sistema (zip para Windows, tar.gz para Linux) y descomprímelo donde quieras. En Android, abre el .apk y permite que tu navegador instale apps.',
+    'how.s2h': 'Añade tu copia', 'how.s2p': 'Abre MHForever y elige tu propio .iso de Freedom Unite (o de Portable 2nd G), de Monster Hunter Freedom (MHF1, Monster Hunter Portable en Japón) o de Monster Hunter Freedom 2. Usa una imagen normal y sin comprimir de tu UMD. Para 4 Ultimate o 4G, elige una imagen .cci descifrada de tu cartucho.',
+    'how.s3h': 'Deja que lo compruebe y lo prepare', 'how.s3p': 'El launcher verifica tu copia y prepara en tu dispositivo lo que el juego necesita. También puede guardar una copia de la imagen en su propia carpeta.',
+    'how.s4h': 'Pulsa Jugar', 'how.s4p': 'Los mandos funcionan sin configurar y hay teclas por defecto para teclado. En Android hay además controles táctiles.',
     'fps.h': 'Más fluido que el original',
-    'fps.p': 'La comparación muestra Freedom Unite. Su juego original va a 30 fotogramas por segundo; MHForever puede dibujar fotogramas intermedios, hasta 180 fps, para que el movimiento se vea más suave en una pantalla rápida. Monster Hunter Freedom también la tiene, hasta 180 fps.',
-    'fps.badge': 'Experimental', 'fps.note': 'Se elige en los Ajustes del juego del launcher (Game settings) o en el menú del juego (Esc). Las escenas pesadas pueden no mantener las tasas más altas. En una pantalla de 60 Hz, todo lo que pase de 60 se ve igual que 60.',
-    'fps.label': 'Fotogramas por segundo', 'fps.pause': 'Pausar', 'fps.play': 'Reproducir', 'fps.unit': 'fotogramas por segundo',
-    'games.h': 'Juegos actuales', 'games.p': 'Los Monster Hunter clásicos y en qué punto está cada uno. El color significa que funciona hoy.', 'games.first': 'Lanzado en', 'games.reg': 'Regiones:', 'games.s.full': 'Totalmente implementado', 'games.s.partial': 'Parcialmente implementado', 'games.s.planned': 'Planeado', 'games.s.none': 'No implementado', 'games.s.mh4u': 'En preview (EU, NA)', 'games.note': 'Monster Hunter y las portadas de sus juegos pertenecen a Capcom. Se muestran solo para identificar cada juego. MHForever no está afiliado a Capcom.',
+    'fps.p': 'La comparación muestra Freedom Unite. Su juego original va a 30 fotogramas por segundo; MHForever puede dibujar fotogramas intermedios, hasta 180 fps, para que el movimiento se vea más suave en una pantalla rápida. Monster Hunter Freedom y Freedom 2 también la tienen. Compara las opciones.',
+    'fps.note': 'Se elige en los Ajustes del juego del launcher (Game settings) o en el menú del juego (Esc). Las escenas pesadas pueden no mantener las tasas más altas. En una pantalla de 60 Hz, todo lo que pase de 60 se ve igual que 60.',
+    'fps.label': 'Fotogramas por segundo', 'fps.pause': 'Pausar', 'fps.unit': 'fotogramas por segundo',
+    'games.h': 'Juegos actuales', 'games.p': 'Los Monster Hunter clásicos y en qué punto está cada uno. El color significa que funciona hoy.', 'games.first': 'Lanzado en', 'games.reg': 'Regiones:', 'games.s.full': 'Totalmente implementado', 'games.s.partial': 'Parcialmente implementado', 'games.s.planned': 'Planeado', 'games.s.none': 'No implementado', 'games.s.preview': 'En preview', 'games.note': 'Monster Hunter y las portadas de sus juegos pertenecen a Capcom. Se muestran solo para identificar cada juego. MHForever no está afiliado a Capcom.',
     'st.h': 'Actividad del proyecto',
-    'st.p': 'Freedom Unite es totalmente jugable en sus tres ediciones y Monster Hunter Freedom también se puede jugar en su edición europea. El multijugador en línea está plenamente implementado y operativo. Si algo se ve o se comporta distinto que en el original, repórtalo.',
     'st.issue': 'Reportar un problema',
-    'live.k': 'Última versión', 'live.dl': 'Descargar', 'live.notes': 'Notas de la versión', 'live.changes': 'Novedades de la última versión', 'live.full': 'Notas completas', 'live.loading': 'Cargando notas de la versión…', 'live.empty': 'No hay notas de la versión disponibles.', 'live.stars': 'Estrellas', 'live.commit': 'Última actualización', 'live.issues': 'Issues abiertas', 'live.ci': 'Compilación', 'ci.pass': 'Correcta', 'ci.fail': 'Fallando', 'ci.run': 'En curso', 'live.src': 'Datos leídos en directo desde GitHub.',
-    'st.k1': 'Juegos', 'st.v1': 'Monster Hunter Freedom Unite (PSP): ediciones europea (ULES01213), norteamericana (ULUS10391) y japonesa (Monster Hunter Portable 2nd G, ULJM05500). Monster Hunter Freedom (MHF1): edición europea (ULES00318), también compatible con el parche Freedom DX v1.8.6. Cada copia guarda sus propios ajustes.',
-    'st.k2': 'Fotogramas', 'st.v2': 'Freedom Unite funciona a 30 fps nativos o de 60 a 180 fps con interpolación. MHF1 funciona actualmente a 30 fps; su interpolación está incluida en la próxima release. Puedes cambiar el ajuste mientras juegas.',
-    'st.k3': 'Juego en línea', 'st.v3': 'El multijugador en línea está plenamente implementado y operativo. Usa los mismos servidores ad hoc que PPSSPP, por lo que los jugadores de MHForever pueden cazar con otros usuarios de MHForever y de PPSSPP. Incluye códigos de amigo, presencia, invitaciones y salas privadas desde el launcher o el menú del juego.',
-    'st.k4': 'Plataformas', 'st.v4': 'Windows y Linux de 64 bits. Varios jugadores reportan que funciona en Steam Deck (SteamOS); los mantenedores no tienen una Deck para probarlo.',
-    'st.k5': 'Mandos', 'st.v5': 'Los mandos funcionan sin configurar. Probado con un DualSense de PS5. Otros mandos que reconozca SDL deberían funcionar.',
-    'st.k6': 'Resolución', 'st.v6': 'Hasta 10 veces los 480×272 originales, con un filtro de texturas más suave opcional. Se puede cambiar mientras juegas.',
-    'st.k7': 'Otros juegos', 'st.v7': 'MHForever admite actualmente Freedom Unite y Monster Hunter Freedom. Hay más títulos de Monster Hunter planeados.',
-    'st.k8': 'Menú del juego', 'st.v8': 'Pulsa Escape (o el botón guía del mando) para abrirlo encima del juego, que sigue en marcha: cambia el volumen, la resolución, los fotogramas y la pantalla completa sin reiniciar. Funciona con teclado, mando o ratón.',
-    'st.k9': 'Partidas', 'st.v9': 'El mismo formato que la PSP y PPSSPP: importa tus partidas de una PSP o de PPSSPP y copia las de MHForever a PPSSPP. Solo de tu propia versión del juego.',
-    'vm.h1': 'Misión', 'vm.m': 'Hacer que Monster Hunter se pueda jugar en PCs modernos, de forma nativa, a partir de los discos que la gente ya tiene.',
-    'vm.h2': 'Visión', 'vm.v': 'Un hogar para toda la saga: cada juego, cada región y cada plataforma de la que vino.',
-    'vm.p': 'Hoy es Freedom Unite, completo en sus tres regiones y en línea. El plan es que sean todos.',
+    'live.k': 'Última versión', 'live.dl': 'Descargar', 'live.changes': 'Novedades de la última versión', 'live.full': 'Notas completas', 'live.loading': 'Cargando notas de la versión…', 'live.empty': 'No hay notas de la versión disponibles.', 'live.stars': 'Estrellas', 'live.commit': 'Última actualización', 'live.issues': 'Issues abiertas', 'live.ci': 'Compilación', 'ci.pass': 'Correcta', 'ci.fail': 'Fallando', 'ci.run': 'En curso', 'live.src': 'Datos leídos en directo desde GitHub.',
     'rm.h': 'Hoja de ruta', 'rm.p': 'Lo que está hecho, lo que se está trabajando y lo que viene después. La lista completa con detalles está en GitHub.',
     'rm.link': 'Leer la hoja de ruta completa',
-    'rm.a': 'Runtime de PSP y recompilador', 'rm.b': 'Freedom Unite llega al menú principal', 'rm.c': 'Launcher y versión para Windows',
-    'rm.d': 'Un jugador totalmente jugable', 'rm.e': 'Más fluidez, 60 fps y más', 'rm.f': 'Juego en línea en servidores de la comunidad',
-    'rm.i': 'Menú en el juego y partidas en formato PSP', 'hero.cta1l': 'Descargar para Linux', 'live.altl': 'Descarga para Linux', 'live.altw': 'Descarga para Windows', 'rm.j': 'Versiones para Windows y Linux', 'rm.g': 'Edición norteamericana', 'rm.k': 'Amigos, salas privadas e invitaciones', 'rm.l': 'Edición japonesa (Portable 2nd G)', 'rm.h2': 'Más juegos de la saga, en PSP y más allá',
-    'rm.done': 'Hecho', 'rm.now': 'En curso', 'rm.test': 'En pruebas', 'rm.plan': 'Planeado',
+    'rm.a': 'Runtime de PSP y recompilador',
+    'hero.cta1l': 'Descargar para Linux', 'hero.cta1a': 'Descargar para Android', 'live.alta': 'Descarga para Android', 'live.altl': 'Descarga para Linux', 'live.altw': 'Descarga para Windows', 'rm.j': 'Versiones para Windows y Linux', 'rm.h2': 'Más juegos de la saga, en PSP y más allá',
+    'rm.done': 'Hecho', 'rm.now': 'En curso', 'rm.plan': 'Planeado',
     'faq.h': 'Preguntas', 'faq.p': 'Respuestas cortas a lo que más se pregunta.',
     'faq.q1': '¿Necesito tener el juego?', 'faq.a1': 'Sí. MHForever requiere tu propia copia legítima de Freedom Unite (o Portable 2nd G), de Monster Hunter Freedom (o Portable), de Monster Hunter Freedom 2 o de 4 Ultimate (o 4G). No se incluye ni se descarga ningún recurso del juego.',
     'faq.q2': '¿Qué versión funciona?', 'faq.a2': 'Freedom Unite para PSP en sus ediciones europea (ULES01213), norteamericana (ULUS10391) y japonesa (Monster Hunter Portable 2nd G, ULJM05500). La edición japonesa también funciona con el parche FUComplete. También funciona Monster Hunter Freedom (MHF1) en sus ediciones europea (ULES00318), norteamericana (ULUS10084) y japonesa (Monster Hunter Portable, ULJM05066), incluido el parche Freedom DX v1.8.6, y Monster Hunter Freedom 2 en sus ediciones europea (ULES00851) y norteamericana (ULUS10266). 4 Ultimate (3DS) está en preview en sus ediciones europea (CTR-P-BFGP) y norteamericana (CTR-P-BFGE), versión 1.0 sin la actualización 1.1, desde una imagen descifrada del cartucho, igual que Monster Hunter 4G, su edición japonesa (CTR-P-BFGJ, el cartucho Rev 1). Puedes añadir varias copias y elegir cuál jugar en la Biblioteca.',
-    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El programa del juego se recompila a código nativo de PC y los servicios del sistema de la consola se reimplementan. Obtienes un programa normal de Windows o Linux.',
-    'faq.q4': '¿Es legal?', 'faq.a4': 'MHForever no contiene código ni recursos de Capcom ni de Sony y te pide usar tu propia copia. No está afiliado a Capcom ni a Sony. Esto no es asesoramiento legal y las leyes cambian según el país.',
+    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El programa del juego se recompila a código nativo y los servicios del sistema de la consola se reimplementan. Obtienes un programa normal de Windows, Linux o Android.',
+    'faq.q4': '¿Es legal?', 'faq.a4': 'MHForever no contiene código ni recursos de Capcom, Sony ni Nintendo y te pide usar tu propia copia. No está afiliado a Capcom, Sony ni Nintendo. Esto no es asesoramiento legal y las leyes cambian según el país.',
     'faq.q5': '¿Puedo jugar en línea con amigos?', 'faq.a5': 'El multijugador en línea está plenamente implementado y operativo en Freedom Unite y en Freedom. En el launcher, abre Settings → Online y elige un servidor: puedes encontrarte con otros jugadores en la Sala de Reunión y salir de misión, también con usuarios de PPSSPP. Puedes añadir amigos por código, ver quién está conectado, enviar invitaciones, unirte con un clic y usar salas privadas con código. Los demás jugadores nunca ven tu dirección.',
     'faq.q6': '¿Funciona en Linux o en Steam Deck?', 'faq.a6': 'Linux sí: desde la 0.4.1 hay una descarga para Linux junto a la de Windows (necesita GTK 3, que casi cualquier escritorio tiene, y se compila en Ubuntu 24.04, así que distribuciones muy antiguas pueden no ejecutarla). El archivo incluye WebKitGTK, así que el launcher también se abre en Steam Deck (SteamOS) sin instalar nada. Se prueba en el propio sistema de SteamOS en el CI y varios jugadores reportan que funciona, pero los mantenedores no tienen una Deck para probarlo. Los reportes son bienvenidos.',
+    'faq.q14': '¿Funciona en Android?', 'faq.a14': 'Sí, en preview, desde la 0.16.0: Freedom Unite, Freedom y Freedom 2, en móviles, tablets y consolas portátiles ARM de 64 bits con Android 8 o posterior, con controles táctiles o con mando. Descarga el .apk en tu dispositivo, ábrelo, permite que tu navegador instale apps y añade tu propia .iso. 4 Ultimate y 4G aún no están en Android. Se ha probado en un emulador y en pocos dispositivos reales, así que cuéntanos cómo va en el tuyo en Discord o en GitHub.',
     'faq.q7': '¿Cómo reporto un fallo?', 'faq.a7': 'Abre una issue en GitHub con tu versión y lo que pasó, o pregunta en el Discord. Los reportes son bienvenidos.',
-    'faq.q8': '¿Perderé mis partidas al actualizar?', 'faq.a8': 'No. Las partidas se guardan en Documents\\MHForever\\saves (en Linux, ~/.local/share/MHForever/saves) y tus ajustes en %APPDATA%\\MHForever, fuera de la carpeta del programa, así que actualizar nunca los toca. Desde la 0.7 el launcher se actualiza solo con un clic.',
+    'faq.q8': '¿Perderé mis partidas al actualizar?', 'faq.a8': 'No. Las partidas se guardan en Documents\\MHForever\\saves (en Linux, ~/.local/share/MHForever/saves) y tus ajustes en %APPDATA%\\MHForever, fuera de la carpeta del programa, así que actualizar nunca los toca. Desde la 0.7 el launcher se actualiza solo con un clic. En Android, actualizar conserva tus partidas, pero desinstalar la app las borra: Back up saves, en los Ajustes del juego (Game settings), las copia fuera.',
     'faq.q9': '¿Puedo usar partidas de una PSP real o de PPSSPP?', 'faq.a9': 'Sí, de tu propia versión del juego (una partida europea funciona con la edición europea y una norteamericana con la norteamericana). En los Ajustes del juego del launcher (Game settings), en Saves, elige la carpeta que las contiene. Tu partida actual se guarda en una copia de seguridad. Las partidas de MHForever también se cargan en PPSSPP. En una PSP real no está garantizado.',
-    'faq.q10': '¿Qué tasas de fotogramas hay?', 'faq.a10': 'Freedom Unite funciona a 30 fps nativos y permite interpolación de 60 a 180 fps. MHF1 funciona actualmente a 30 fps; la interpolación está incluida en la próxima release. Las escenas pesadas pueden no mantener las tasas más altas.',
-    'faq.q11': '¿Puedo cambiar los gráficos o el sonido mientras juego?', 'faq.a11': 'Sí. Pulsa Escape en el juego y se abre un menú encima (el juego sigue en marcha) donde cambias el volumen, la resolución (hasta 10×), los fotogramas (de 30 a 180) y la pantalla completa sin reiniciar.',
+    'faq.q11': '¿Puedo cambiar los gráficos o el sonido mientras juego?', 'faq.a11': 'Sí. Pulsa Escape en el juego (Atrás en Android) y se abre un menú encima (el juego sigue en marcha) donde cambias el volumen, la resolución (hasta 10×), los fotogramas (de 30 a 180) y la pantalla completa sin reiniciar.',
     'end.discord': 'Únete al Discord',
-    'faq.q12': '¿Hay una comunidad?', 'faq.a12': 'Sí, un servidor de Discord para pedir ayuda, reportar fallos, hacer sugerencias y seguir las novedades. Trae tu propia copia del juego: allí no se habla de piratería.',
     'end.h': '¿Listo para cazar?', 'end.p': 'Descarga el launcher, añade tu propia copia y pulsa Jugar.',
-    'foot.legal': 'MHForever es un proyecto de fans no oficial. No está afiliado, respaldado ni patrocinado por Capcom ni por Sony. Monster Hunter es una marca de su propietario y se usa aquí solo para describir con qué juegos funciona el proyecto.',
-    'hero.chip6': 'Packs de texturas HD',
-    'st.k10': 'Texturas HD',
-    'st.v10': 'Los packs de texturas hechos para PPSSPP, como KHD, sustituyen las texturas del juego por otras más nítidas (desde la 0.8.2). Se elige uno por copia del juego en los Ajustes del juego (Game settings) y se activa o desactiva mientras juegas. Funciona con las ediciones europea, norteamericana y japonesa. No se incluye ningún pack: descargas el que te guste.',
-    'st.k11': 'Actualizaciones',
-    'st.v11': 'El launcher se actualiza solo (desde la 0.7): cuando sale una versión nueva, un clic en "Update now" la descarga, la comprueba y reinicia. Tus partidas y ajustes nunca se tocan.',
-    'rm.m': 'Edición japonesa y launcher que se actualiza solo',
-    'rm.n': 'Interpolación más fluida y packs de texturas HD',
-    'rm.o': 'Freedom Unite y Freedom jugables', 'rm.r': '4 Ultimate y 4G (3DS), en preview',
+    'foot.legal': 'MHForever es un proyecto de fans no oficial. No está afiliado, respaldado ni patrocinado por Capcom, Sony ni Nintendo. Monster Hunter es una marca de su propietario y se usa aquí solo para describir con qué juegos funciona el proyecto.',
+    'rm.o': 'Freedom Unite, Freedom y Freedom 2 jugables', 'rm.s': 'Android, en preview', 'rm.r': '4 Ultimate y 4G (3DS), en preview',
     'faq.q13': '¿Puedo usar packs de texturas HD?',
-    'faq.a13': 'Sí, desde la 0.8.2. Funcionan los packs hechos para PPSSPP (una carpeta con un textures.ini e imágenes PNG o KTX2), como KHD. Descarga uno, descomprímelo y elige su carpeta en los Ajustes del juego del launcher (Game settings → Texture pack): el launcher te muestra lo que tiene para tu edición y después lo copia o lo usa donde está. No se incluye ningún pack.',
-    'st.k12': 'Mejoras',
-    'st.v12': 'Todo opcional: pantalla panorámica, texto en HD, sombras proyectadas, packs de texturas HD, cámara con stick analógico y ratón, HUD más pequeño, y la traducción FUComplete como copia propia.',
-    'rm.q': 'Pantalla panorámica, texto en HD y sombras proyectadas'
+    'faq.a13': 'Sí, desde la 0.8.2. Funcionan los packs hechos para PPSSPP (una carpeta con un textures.ini e imágenes PNG o KTX2), como KHD. Descarga uno, descomprímelo y elige su carpeta en los Ajustes del juego del launcher (Game settings → Texture pack): el launcher te muestra lo que tiene para tu edición y después lo copia o lo usa donde está. No se incluye ningún pack.'
   };
 
   var JA = {
     'nav.project': 'プロジェクト', 'nav.games': '対応ゲーム', 'nav.how': '使い方', 'nav.fps': 'フレームレート', 'nav.status': '活動',
     'nav.roadmap': 'ロードマップ', 'nav.faq': 'よくある質問', 'nav.star': 'GitHubでスター',
-    'hero.h1': '往年のモンスターハンターを、PCネイティブで。',
-    'hero.sub': 'MHForeverは、静的再コンパイルによる非公式ネイティブPC移植のマルチゲームプラットフォームです。現在、Freedom Unite（欧州・北米・日本版）とMonster Hunter Freedom（欧州・北米・日本版）、Monster Hunter Freedom 2（欧州・北米版）がプレイ可能で、4 Ultimate（3DS、欧州・北米版）とMH4G（3DS、日本版）はプレビュー版です。ほかの作品も予定しています。',
+    'hero.h1': '往年のモンスターハンターを、PCとAndroidでネイティブに。',
+    'hero.sub': 'MHForeverは、静的再コンパイルによる非公式ネイティブ移植のマルチゲームプラットフォームです。Windows・Linuxに対応し、Androidはプレビュー版です。現在、Freedom Unite（欧州・北米・日本版）とMonster Hunter Freedom（欧州・北米・日本版）、Monster Hunter Freedom 2（欧州・北米版）がプレイ可能で、4 Ultimate（3DS、欧州・北米版）とMH4G（3DS、日本版）はPCのプレビュー版です。ほかの作品も予定しています。',
     'hero.cta1': 'Windows版をダウンロード', 'hero.cta2': 'GitHubで見る',
-    'hero.chip1': '2作品がプレイ可能', 'hero.chip2': 'MHFU: EU・NA・JP ／ MHF1: EU・NA・JP ／ 4U: EU・NA', 'hero.chip5': 'オンラインプレイ（実験的）', 'hero.chip3': 'GitHubの最新リリース',
-    'hero.chip4': 'オープンソース GPL-3.0',
+    'hero.chip1': '3作品がプレイ可能', 'hero.chip2': 'Windows ・ Linux ・ Android', 'hero.chip5': 'オンラインマルチプレイ', 'hero.chip3': 'GitHubの最新リリース',
     'hero.note': 'ご自身で入手したゲームのコピーが必要です。ゲームのファイルは同梱されず、ダウンロードもされません。',
     'mock.home': 'ホーム', 'mock.welcome': 'ようこそ', 'mock.h': 'ゲームを持ち込もう。',
     'mock.p': 'お手持ちのコピーを追加して、PCでネイティブに遊べます。', 'mock.add': 'コピーを追加',
@@ -110,90 +81,61 @@
     'mock.c2': 'このPCでゲームを準備しました', 'mock.c3': '何もアップロードされません', 'mock.s4p': '欧州版 ULES01213',
     'mock.play': 'プレイ',
     'what.h': 'エミュレーターではなく、ネイティブなプログラム',
-    'what.p': 'ゲームのコードは事前にPC向けのネイティブコードへ変換され、本体のシステム機能は再実装されています。その結果、ゲームを直接動かす通常のWindows・Linuxプログラムになり、周りには最新のランチャーが付きます。',
+    'what.p': 'ゲームのコードは事前にネイティブコードへ変換され、本体のシステム機能は再実装されています。その結果、ゲームを直接動かす通常のWindows・Linux・Androidプログラムになり、周りには最新のランチャーが付きます。',
     'what.r1h': 'エミュレーターではなくネイティブ',
     'what.r1p': 'エミュレーターを介しません。だから高解像度や好きなコントローラーを利用できます。オンラインマルチプレイはFreedom UniteとFreedomで完全に実装され、現在も稼働しています。',
     'what.r2h': 'あなたのコピー、あなたのファイル',
-    'what.r2p': 'MHForeverはゲームのデータを同梱もダウンロードもしません。すべてあなたが用意したディスクイメージから読み込まれ、セーブデータもあなたのPCに残ります。',
-    'what.r3h': '拡張を前提に',
-    'what.r3p': '各ゲームは共通ランタイム上のモジュールとして実装されています。現在はFreedom Unite（欧州・北米・日本版）とMonster Hunter Freedom（欧州版）に対応しています。ほかのタイトルも予定しています。',
+    'what.r2p': 'MHForeverはゲームのデータを同梱もダウンロードもしません。すべてあなたが用意したディスクイメージから読み込まれ、セーブデータもお使いの端末に残ります。',
     'how.h': 'ディスクイメージからプレイまで', 'how.p': '手順は4つ。すべてランチャーの中で完結し、開発ツールは不要です。',
-    'how.s1h': 'ダウンロードして展開', 'how.s1p': 'Releasesページからお使いの環境のファイル（Windowsはzip、Linuxはtar.gz）を入手し、好きな場所に展開します。',
-    'how.s2h': 'コピーを追加', 'how.s2p': 'MHForever.exe を開き、お手持ちのFreedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（MHF1、日本ではモンスターハンターポータブル）、もしくはMonster Hunter Freedom 2 の .iso を選びます。UMDから圧縮せずに吸い出した通常のイメージを使用してください。4 UltimateまたはMH4Gの場合は、お手持ちのカートリッジから吸い出した復号済みの .cci を選びます。',
-    'how.s3h': '確認と準備を任せる', 'how.s3p': 'ランチャーがコピーを検証し、ゲームに必要なものをお使いのPC上で準備します。イメージのコピーを専用フォルダに保存することもできます。',
-    'how.s4h': 'プレイを押す', 'how.s4p': 'ゲームパッドは設定なしで使え、キーボードの初期設定も用意されています。',
+    'how.s1h': 'ダウンロードして展開', 'how.s1p': 'Releasesページからお使いの環境のファイル（Windowsはzip、Linuxはtar.gz）を入手し、好きな場所に展開します。Androidでは .apk を開き、ブラウザーによるアプリのインストールを許可します。',
+    'how.s2h': 'コピーを追加', 'how.s2p': 'MHForever を開き、お手持ちのFreedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（MHF1、日本ではモンスターハンターポータブル）、もしくはMonster Hunter Freedom 2 の .iso を選びます。UMDから圧縮せずに吸い出した通常のイメージを使用してください。4 UltimateまたはMH4Gの場合は、お手持ちのカートリッジから吸い出した復号済みの .cci を選びます。',
+    'how.s3h': '確認と準備を任せる', 'how.s3p': 'ランチャーがコピーを検証し、ゲームに必要なものをお使いの端末で準備します。イメージのコピーを専用フォルダに保存することもできます。',
+    'how.s4h': 'プレイを押す', 'how.s4p': 'ゲームパッドは設定なしで使え、キーボードの初期設定も用意されています。Androidではタッチ操作も使えます。',
     'fps.h': 'オリジナルよりなめらかに',
-    'fps.p': '下の比較はFreedom Uniteのものです。オリジナルは毎秒30フレームで動きますが、MHForeverは間のフレームを追加で描いて最大180fpsにできます。Monster Hunter Freedomも最大180fpsに対応しています。',
-    'fps.badge': '試験的機能', 'fps.note': 'ランチャーのゲーム設定（Game settings）、またはゲーム内メニュー（Esc）で選べます。負荷の高い場面では最高レートを維持できないことがあります。60Hzの画面では、60を超えても60と同じ見え方になります。',
-    'fps.label': '毎秒のフレーム数', 'fps.pause': '一時停止', 'fps.play': '再生', 'fps.unit': 'フレーム／秒',
-    'games.h': '対応ゲーム', 'games.p': 'クラシックなモンスターハンターシリーズと、それぞれの対応状況です。色がついているものは現在プレイできます。', 'games.first': '初出', 'games.reg': '発売地域:', 'games.s.full': '完全対応', 'games.s.partial': '一部対応', 'games.s.planned': '対応予定', 'games.s.none': '未対応', 'games.s.mh4u': 'プレビュー（欧州・北米版）', 'games.note': 'モンスターハンターおよび各ゲームのカバーアートはカプコンに帰属します。ゲームを識別する目的でのみ表示しています。MHForeverはカプコンとは無関係です。',
+    'fps.p': '下の比較はFreedom Uniteのものです。オリジナルは毎秒30フレームで動きますが、MHForeverは間のフレームを追加で描いて最大180fpsにできます。Monster Hunter FreedomとFreedom 2も対応しています。',
+    'fps.note': 'ランチャーのゲーム設定（Game settings）、またはゲーム内メニュー（Esc）で選べます。負荷の高い場面では最高レートを維持できないことがあります。60Hzの画面では、60を超えても60と同じ見え方になります。',
+    'fps.label': '毎秒のフレーム数', 'fps.pause': '一時停止', 'fps.unit': 'フレーム／秒',
+    'games.h': '対応ゲーム', 'games.p': 'クラシックなモンスターハンターシリーズと、それぞれの対応状況です。色がついているものは現在プレイできます。', 'games.first': '初出', 'games.reg': '発売地域:', 'games.s.full': '完全対応', 'games.s.partial': '一部対応', 'games.s.planned': '対応予定', 'games.s.none': '未対応', 'games.s.preview': 'プレビュー版', 'games.note': 'モンスターハンターおよび各ゲームのカバーアートはカプコンに帰属します。ゲームを識別する目的でのみ表示しています。MHForeverはカプコンとは無関係です。',
     'st.h': 'プロジェクトの活動',
-    'st.p': 'Freedom Uniteは欧州・北米・日本の3つの版でプレイでき、Monster Hunter Freedomも欧州版でプレイ可能です。オンラインマルチプレイは完全に実装され、現在も稼働しています。オリジナルと見た目や動きが異なる場合は報告してください。',
     'st.issue': '問題を報告する',
-    'live.k': '最新リリース', 'live.dl': 'ダウンロード', 'live.notes': 'リリースノート', 'live.changes': '最新リリースの変更点', 'live.full': 'すべてのリリースノート', 'live.loading': 'リリースノートを読み込み中…', 'live.empty': 'リリースノートはありません。', 'live.stars': 'スター', 'live.commit': '最終更新', 'live.issues': '未解決のIssue', 'live.ci': 'ビルド', 'ci.pass': '成功', 'ci.fail': '失敗', 'ci.run': '実行中', 'live.src': 'GitHubからリアルタイムで取得しています。',
-    'st.k1': '対応タイトル', 'st.v1': 'Monster Hunter Freedom Unite（PSP）：欧州版（ULES01213）、北米版（ULUS10391）、日本版（Monster Hunter Portable 2nd G、ULJM05500）。Monster Hunter Freedom（MHF1）：欧州版（ULES00318）、Freedom DX v1.8.6パッチにも対応。ゲームのコピーごとに設定を保存します。',
-    'st.k2': 'フレームレート', 'st.v2': 'Freedom Uniteは標準の30fps、またはフレーム補間による60〜180fpsに対応。MHF1は現在30fpsで動作し、フレーム補間は次回リリースに含まれます。プレイ中に設定を変更できます。',
-    'st.k3': 'オンラインプレイ', 'st.v3': 'PPSSPPと同じアドホックサーバーで、ほかのMHForeverプレイヤーやPPSSPPのプレイヤーと一緒に狩りに行けます（0.6から）。0.8からは、コードで追加するフレンド、誰がどこでオンラインかの表示、招待とワンクリック参加、コード付きのプライベートルームに、ランチャーとゲーム内メニューの両方から対応しています。',
-    'st.k4': 'プラットフォーム', 'st.v4': 'WindowsとLinux（64ビット）。Steam Deck（SteamOS）で動いたという報告がプレイヤーから届いていますが、開発者はDeckを持っていないため公式な検証はしていません。',
-    'st.k5': 'コントローラー', 'st.v5': 'ゲームパッドは設定なしで使えます。PS5 DualSenseで動作確認済み。SDLが認識するほかのパッドも動くはずです。',
-    'st.k6': '解像度', 'st.v6': 'オリジナルの480×272の最大10倍。より滑らかなテクスチャフィルターも選べます。プレイ中に変更できます。',
-    'st.k7': 'ほかのゲーム', 'st.v7': '現在、Freedom UniteとMonster Hunter Freedomに対応しています。ほかのMonster Hunterタイトルも予定しています。',
-    'st.k8': 'ゲーム内メニュー', 'st.v8': 'Esc（またはコントローラーのガイドボタン）でゲームを止めずにメニューを開き、音量・解像度・フレームレート・フルスクリーンを再起動なしで変更できます。キーボード、コントローラー、マウスに対応しています。',
-    'st.k9': 'セーブデータ', 'st.v9': 'PSPやPPSSPPと同じ形式です。PSPやPPSSPPのセーブデータを取り込めるほか、MHForeverのセーブデータをPPSSPPにコピーして使えます。対象はお手持ちと同じバージョンのゲームのみです。',
-    'vm.h1': 'ミッション', 'vm.m': 'すでに手元にあるディスクから、モンスターハンターを現代のPCでネイティブに遊べるようにすること。',
-    'vm.h2': 'ビジョン', 'vm.v': 'シリーズ全体の拠り所となること。すべてのゲーム、すべての地域、そして元のすべてのプラットフォームを。',
-    'vm.p': '今はFreedom Uniteが3つの地域とオンラインで完成しています。目指すのは、すべてです。',
+    'live.k': '最新リリース', 'live.dl': 'ダウンロード', 'live.changes': '最新リリースの変更点', 'live.full': 'すべてのリリースノート', 'live.loading': 'リリースノートを読み込み中…', 'live.empty': 'リリースノートはありません。', 'live.stars': 'スター', 'live.commit': '最終更新', 'live.issues': '未解決のIssue', 'live.ci': 'ビルド', 'ci.pass': '成功', 'ci.fail': '失敗', 'ci.run': '実行中', 'live.src': 'GitHubからリアルタイムで取得しています。',
     'rm.h': 'ロードマップ', 'rm.p': '完了したこと、取り組み中のこと、これからのこと。詳細な一覧はGitHubにあります。',
     'rm.link': '完全なロードマップを読む',
-    'rm.a': 'PSPランタイムとリコンパイラー', 'rm.b': 'Freedom Uniteがメインメニューまで到達', 'rm.c': 'ランチャーとWindows版リリース',
-    'rm.d': 'シングルプレイを遊べる状態に', 'rm.e': 'よりなめらかなフレームレート（60fps以上）', 'rm.f': 'コミュニティサーバーでのオンラインプレイ',
-    'rm.i': 'ゲーム内メニューとPSP形式のセーブデータ', 'hero.cta1l': 'Linux版をダウンロード', 'live.altl': 'Linux版', 'live.altw': 'Windows版', 'rm.j': 'Windows版とLinux版のリリース', 'rm.g': '北米版', 'rm.k': 'フレンド、プライベートルーム、招待', 'rm.l': '日本版（ポータブル 2nd G）', 'rm.h2': 'シリーズのほかのゲーム（PSPとその先へ）',
-    'rm.done': '完了', 'rm.now': '取り組み中', 'rm.test': 'テスト中', 'rm.plan': '予定',
+    'rm.a': 'PSPランタイムとリコンパイラー',
+    'hero.cta1l': 'Linux版をダウンロード', 'hero.cta1a': 'Android版をダウンロード', 'live.alta': 'Android版', 'live.altl': 'Linux版', 'live.altw': 'Windows版', 'rm.j': 'Windows版とLinux版のリリース', 'rm.h2': 'シリーズのほかのゲーム（PSPとその先へ）',
+    'rm.done': '完了', 'rm.now': '取り組み中', 'rm.plan': '予定',
     'faq.h': 'よくある質問', 'faq.p': 'よく聞かれることへの短い答えです。',
     'faq.q1': 'ゲームを持っている必要がありますか？', 'faq.a1': 'はい。Freedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（またはポータブル）、Monster Hunter Freedom 2、または4 Ultimate（またはMH4G）の正規コピーが必要です。ゲームデータは同梱もダウンロードもされません。',
     'faq.q2': 'どのバージョンで動きますか？', 'faq.a2': 'Freedom Uniteは欧州版（ULES01213）、北米版（ULUS10391）、日本版（Monster Hunter Portable 2nd G、ULJM05500）に対応しています。日本版はFUCompleteパッチを当てても動作します。さらにMonster Hunter Freedom（MHF1）の欧州版（ULES00318）、北米版（ULUS10084）、日本版（モンスターハンターポータブル、ULJM05066）とFreedom DX v1.8.6パッチ、Monster Hunter Freedom 2の欧州版（ULES00851）と北米版（ULUS10266）にも対応しています。4 Ultimate（3DS）は欧州版（CTR-P-BFGP）と北米版（CTR-P-BFGE）のバージョン1.0（1.1アップデートなし）に、復号済みのカートリッジイメージからプレビュー版として対応しています。日本版のモンスターハンター4G（CTR-P-BFGJ、Rev 1カートリッジ）も同様に対応しています。複数のコピーを追加し、ライブラリから選択できます。',
-    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのプログラムをPC向けのネイティブコードに再コンパイルし、本体のシステム機能を再実装しています。通常のWindows・Linuxプログラムとして動きます。',
-    'faq.q4': '合法ですか？', 'faq.a4': 'MHForeverにはCapcomやSonyのコードやデータは含まれず、ご自身のコピーを使う前提です。CapcomおよびSonyとは無関係です。これは法的助言ではなく、法律は国によって異なります。',
+    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのプログラムをネイティブコードに再コンパイルし、本体のシステム機能を再実装しています。通常のWindows・Linux・Androidプログラムとして動きます。',
+    'faq.q4': '合法ですか？', 'faq.a4': 'MHForeverにはCapcom、Sony、Nintendoのコードやデータは含まれず、ご自身のコピーを使う前提です。Capcom、Sony、Nintendoとは無関係です。これは法的助言ではなく、法律は国によって異なります。',
     'faq.q5': 'フレンドとオンラインで遊べますか？', 'faq.a5': 'Freedom UniteとFreedomのオンラインマルチプレイは完全に実装され、現在も稼働しています。ランチャーで Settings → Online を開いてサーバーを選ぶと、ゲーム内の集会所でほかのプレイヤーやPPSSPPのプレイヤーとクエストに行けます。フレンドコード、招待、ワンクリック参加、コード付きプライベートルームも利用できます。ほかのプレイヤーにあなたのアドレスが見えることはありません。',
     'faq.q6': 'LinuxやSteam Deckで動きますか？', 'faq.a6': 'Linux、はい。0.4.1からWindows版と並んでLinux版を配布しています（ほとんどのデスクトップにあるGTK 3が必要で、Ubuntu 24.04でビルドしているため、非常に古いディストリビューションでは動かない場合があります）。アーカイブにWebKitGTKが含まれているため、Steam Deck（SteamOS）でも何もインストールせずにランチャーが開きます。CIでSteamOS自体のシステム上でテストしており、動いたという報告もプレイヤーから届いていますが、開発者はDeckを持っていません。報告を歓迎します。',
+    'faq.q14': 'Androidで動きますか？', 'faq.a14': 'はい、0.16.0からプレビュー版として動きます。Freedom Unite、Freedom、Freedom 2を、Android 8以降の64ビットARMスマートフォン、タブレット、携帯ゲーム機で、タッチ操作またはコントローラーで遊べます。端末で .apk をダウンロードして開き、ブラウザーによるアプリのインストールを許可してから、お手持ちの .iso を追加してください。4 UltimateとMH4GはまだAndroidに対応していません。エミュレーターでテストしていますが、実機での確認はまだ少ないため、DiscordやGitHubでの報告をお待ちしています。',
     'faq.q7': '不具合はどう報告すればいいですか？', 'faq.a7': 'バージョンと状況を添えて、GitHubでissueを開くか、Discordで質問してください。報告をお待ちしています。',
-    'faq.q8': 'アップデートするとセーブデータは消えますか？', 'faq.a8': 'いいえ。セーブデータは Documents\\MHForever\\saves（Linuxでは ~/.local/share/MHForever/saves）に、設定は %APPDATA%\\MHForever に保存され、プログラムのフォルダの外にあるため、アップデートしても影響を受けません。0.7からランチャーはワンクリックで自動アップデートします。',
+    'faq.q8': 'アップデートするとセーブデータは消えますか？', 'faq.a8': 'いいえ。セーブデータは Documents\\MHForever\\saves（Linuxでは ~/.local/share/MHForever/saves）に、設定は %APPDATA%\\MHForever に保存され、プログラムのフォルダの外にあるため、アップデートしても影響を受けません。0.7からランチャーはワンクリックで自動アップデートします。Androidでは、アップデートしてもセーブデータは残りますが、アプリをアンインストールすると消えます。ゲーム設定（Game settings）の Back up saves で外部にコピーできます。',
     'faq.q9': '実機PSPやPPSSPPのセーブデータは使えますか？', 'faq.a9': 'はい、お手持ちと同じバージョンのゲームのものなら使えます（欧州版のセーブは欧州版、北米版のセーブは北米版で）。ランチャーのゲーム設定（Game settings）の Saves で、セーブデータのあるフォルダーを選んでください。いまのセーブデータはバックアップフォルダーに残ります。MHForeverのセーブデータはPPSSPPでも読み込めます。実機PSPで読み込めるかどうかは保証できません。',
-    'faq.q10': '選べるフレームレートは？', 'faq.a10': 'Freedom Uniteは標準30fpsで、フレーム補間により60〜180fpsを選べます。MHF1は現在30fpsで動作し、フレーム補間は次回リリースに含まれます。負荷の高い場面では最高レートを維持できないことがあります。',
-    'faq.q11': 'プレイ中に画質や音量を変えられますか？', 'faq.a11': 'はい。ゲーム中にEscを押すと、ゲームを止めずにメニューが開き、音量、解像度（最大10倍）、フレームレート（30〜180）、フルスクリーンを再起動なしで変更できます。',
+    'faq.q11': 'プレイ中に画質や音量を変えられますか？', 'faq.a11': 'はい。ゲーム中にEsc（Androidでは戻る）を押すと、ゲームを止めずにメニューが開き、音量、解像度（最大10倍）、フレームレート（30〜180）、フルスクリーンを再起動なしで変更できます。',
     'end.discord': 'Discordに参加',
-    'faq.q12': 'コミュニティはありますか？', 'faq.a12': 'はい、ヘルプ、不具合の報告、提案、リリース情報のためのDiscordサーバーがあります。ゲームはご自身のコピーをご用意ください。海賊版の話題は禁止です。',
     'end.h': '狩りの準備はできましたか？', 'end.p': 'ランチャーをダウンロードし、お手持ちのコピーを追加して、プレイを押すだけです。',
-    'foot.legal': 'MHForeverは非公式のファンプロジェクトです。CapcomおよびSonyとは提携・承認・後援の関係にありません。Monster Hunterは各権利者の商標であり、このプロジェクトが対応するゲームを説明する目的でのみ使用しています。',
-    'hero.chip6': 'HDテクスチャパック',
-    'st.k10': 'HDテクスチャ',
-    'st.v10': 'PPSSPP向けに作られたテクスチャパック（KHDなど）で、ゲームのテクスチャをより鮮明なものに置き換えられます（0.8.2から）。ゲームのコピーごとにゲーム設定（Game settings）で選び、プレイ中にオン・オフを切り替えられます。欧州版・北米版・日本版で使えます。パックは同梱されないので、お好みのものをダウンロードしてください。',
-    'st.k11': 'アップデート',
-    'st.v11': 'ランチャーは自動でアップデートします（0.7から）。新しいバージョンが出たら「Update now」を押すだけで、ダウンロード・確認・再起動まで行います。セーブデータと設定には一切触れません。',
-    'rm.m': '日本版と自動アップデートするランチャー',
-    'rm.n': 'より滑らかなフレーム補間とHDテクスチャパック',
-    'rm.o': 'Freedom UniteとFreedomに対応', 'rm.r': '4 UltimateとMH4G（3DS）プレビュー版',
+    'foot.legal': 'MHForeverは非公式のファンプロジェクトです。Capcom、Sony、Nintendoとは提携・承認・後援の関係にありません。Monster Hunterは各権利者の商標であり、このプロジェクトが対応するゲームを説明する目的でのみ使用しています。',
+    'rm.o': 'Freedom Unite、Freedom、Freedom 2に対応', 'rm.s': 'Android版（プレビュー）', 'rm.r': '4 UltimateとMH4G（3DS）プレビュー版',
     'faq.q13': 'HDテクスチャパックは使えますか？',
-    'faq.a13': 'はい、0.8.2から使えます。PPSSPP向けに作られたパック（textures.iniとPNGまたはKTX2画像の入ったフォルダー）、たとえばKHDに対応しています。ダウンロードして展開し、ランチャーのゲーム設定（Game settings → Texture pack）でフォルダーを選んでください。お使いの版向けの内容が表示され、コピーするかその場所のまま使うかを選べます。パックは同梱されていません。',
-    'st.k12': '拡張機能',
-    'st.v12': 'すべて任意：ワイド画面、HDテキスト、投影シャドウ、HDテクスチャパック、アナログ・マウスカメラ、小さいHUD、FUComplete翻訳版を独立したコピーとして。',
-    'rm.q': 'ワイド画面、HDテキスト、投影シャドウ'
+    'faq.a13': 'はい、0.8.2から使えます。PPSSPP向けに作られたパック（textures.iniとPNGまたはKTX2画像の入ったフォルダー）、たとえばKHDに対応しています。ダウンロードして展開し、ランチャーのゲーム設定（Game settings → Texture pack）でフォルダーを選んでください。お使いの版向けの内容が表示され、コピーするかその場所のまま使うかを選べます。パックは同梱されていません。'
   };
 
   var DICT = { es: ES, ja: JA };
-  var isLinux = /Linux|X11/i.test(navigator.userAgent) && !/Android/i.test(navigator.userAgent);
-  /* Both downloads sit side by side; on Linux the Linux one is the highlighted button. */
-  if (isLinux) {
-    Array.prototype.forEach.call(document.querySelectorAll('.dl-win, .dl-lin'), function (a) {
-      var primary = a.classList.contains('dl-lin');
-      a.classList.toggle('primary', primary);
-      a.classList.toggle('ghost', !primary);
-    });
-  }
+  var system = /Android/i.test(navigator.userAgent) ? 'and' : /Linux|X11/i.test(navigator.userAgent) ? 'lin' : 'win';
+  /* The downloads sit side by side; the visitor's own system comes first, highlighted. */
+  Array.prototype.forEach.call(document.querySelectorAll('.dl-win, .dl-lin, .dl-and'), function (a) {
+    var primary = a.classList.contains('dl-' + system);
+    a.classList.toggle('primary', primary);
+    a.classList.toggle('ghost', !primary);
+    if (primary) a.parentNode.insertBefore(a, a.parentNode.firstChild);
+  });
   var nodes = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
   var EN = {};
   nodes.forEach(function (n) { EN[n.getAttribute('data-i18n')] = n.textContent; });
-  EN['live.altw'] = 'Windows download';
   var lang = 'en';
   var version = '';
 
@@ -282,8 +224,8 @@
           sections.push(current);
         } else current = null;
       } else if (current) {
-        var item = line.match(/^\s*[-*+]\s+(.+)$/);
-        if (item && current.items.length < 4) current.items.push(item[1].replace(/\*\*/g, '').replace(/\*/g, '').trim());
+        var item = line.match(/^ ?[-*+]\s+(.+)$/); /* only the list's own items, not the ones nested in them */
+        if (item && current.items.length < 4) current.items.push(item[1].replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/[*`]/g, '').trim());
       }
     });
     sections = sections.filter(function (section) { return section.items.length; }).slice(0, 2);
@@ -316,26 +258,21 @@
       $('liveVer').textContent = String(rel.tag_name).replace(/^v/, '');
       $('liveDate').textContent = rel.published_at ? fmtDate(rel.published_at) : '';
       var assets = rel.assets || [];
-      var win = assets.filter(function (a) { return /\.zip$/i.test(a.name); })[0];
-      var lin = assets.filter(function (a) { return /\.tar\.gz$/i.test(a.name); })[0];
-      var asset = (isLinux && lin) || win || lin;
-      var alt = asset === lin ? win : lin;
+      var find = function (re) { return assets.filter(function (a) { return re.test(a.name); })[0]; };
+      var files = { win: find(/\.zip$/i), lin: find(/\.tar\.gz$/i), and: find(/\.apk$/i) };
+      var asset = files[system] || files.win;
       if (asset) {
         Array.prototype.forEach.call(document.querySelectorAll('.dl-latest'), function (a) { a.href = asset.browser_download_url; });
         $('liveSize').textContent = fmtSize(asset.size);
       }
-      if (win) Array.prototype.forEach.call(document.querySelectorAll('.dl-win'), function (a) { a.href = win.browser_download_url; });
-      if (lin) Array.prototype.forEach.call(document.querySelectorAll('.dl-lin'), function (a) { a.href = lin.browser_download_url; });
-      var altEl = $('liveAlt');
-      if (altEl) {
-        altEl.style.display = alt ? '' : 'none';
-        if (alt) {
-          altEl.href = alt.browser_download_url;
-          var k = alt === lin ? 'live.altl' : 'live.altw';
-          altEl.setAttribute('data-i18n', k);
-          altEl.textContent = (DICT[lang] && DICT[lang][k]) || (alt === lin ? 'Linux download' : 'Windows download');
-        }
-      }
+      Object.keys(files).forEach(function (k) {
+        if (files[k]) Array.prototype.forEach.call(document.querySelectorAll('.dl-' + k), function (a) { a.href = files[k].browser_download_url; });
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.live-alt'), function (a) {
+        var file = files[a.getAttribute('data-alt')];
+        a.style.display = file && file !== asset ? '' : 'none';
+        if (file) a.href = file.browser_download_url;
+      });
       if (rel.html_url) $('liveNotes').href = rel.html_url;
     }
     if (repo) {
