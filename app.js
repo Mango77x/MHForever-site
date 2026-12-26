@@ -64,6 +64,7 @@
     'rm.o': 'Freedom Unite, Freedom, Freedom 2 y Portable 3rd jugables', 'rm.r': '4 Ultimate y 4G (3DS) jugables', 'rm.d': 'Dos (PlayStation 2) jugable con el parche en inglés', 'rm.dj': 'Dos en su copia japonesa original',
     'faq.q13': '¿Puedo usar packs de texturas HD?',
     'faq.a13': 'Sí, desde la 0.8.2. Funcionan los packs hechos para PPSSPP (una carpeta con un textures.ini e imágenes PNG o KTX2), como KHD. Descarga uno, descomprímelo y elige su carpeta en los Ajustes del juego del launcher (Game settings → Texture pack): el launcher te muestra lo que tiene para tu edición y después lo copia o lo usa donde está. No se incluye ningún pack.',
+    'faq.q16': '¿Qué añade a los juegos originales?', 'faq.a16': 'Todo es opcional. Todos los juegos tienen resoluciones más altas, pantalla panorámica, cámara analógica y controles que puedes asignar arma por arma. Desde la 0.23.0, todos los juegos de PSP tienen además recolectar manteniendo el botón, un indicador de afilado, la caja de suministros rápida, transiciones rápidas y la opción de saltar la intro, y con la cámara de ratón activada, el ratón apunta las ballestas y, desde Freedom 2, también los arcos. Freedom Unite tiene más, como indicadores de recolección y conjuntos de equipo. En Windows y Linux, Discord puede mostrar a qué juego estás jugando; se desactiva en el launcher, en Settings → Profile.',
     'faq.q15': '¿Es compatible con RetroAchievements?', 'faq.a15': 'Sí, en modo casual, en Freedom Unite, Freedom, Portable 3rd y Dos, con las copias que RetroAchievements reconoce. Inicia sesión en los ajustes del launcher (Settings) y los logros se desbloquean mientras juegas. RetroAchievements es un proyecto independiente de la comunidad.'
   };
 
@@ -123,6 +124,7 @@
     'rm.o': 'Freedom Unite、Freedom、Freedom 2、ポータブル 3rdに対応', 'rm.r': '4 UltimateとMH4G（3DS）に対応', 'rm.d': 'ドス（PlayStation 2、英語化パッチ適用版）に対応', 'rm.dj': 'ドスの日本語版（パッチなし）',
     'faq.q13': 'HDテクスチャパックは使えますか？',
     'faq.a13': 'はい、0.8.2から使えます。PPSSPP向けに作られたパック（textures.iniとPNGまたはKTX2画像の入ったフォルダー）、たとえばKHDに対応しています。ダウンロードして展開し、ランチャーのゲーム設定（Game settings → Texture pack）でフォルダーを選んでください。お使いの版向けの内容が表示され、コピーするかその場所のまま使うかを選べます。パックは同梱されていません。',
+    'faq.q16': 'オリジナルのゲームに何が追加されますか？', 'faq.a16': 'すべて任意の設定です。全作品で高解像度、ワイドスクリーン、アナログカメラ、武器ごとの操作割り当てが使えます。0.23.0からは、PSPの全作品で、長押しでの採取、斬れ味ゲージ、支給品ボックスの高速化、画面切り替えの高速化、オープニングのスキップも使えます。マウスカメラをオンにすると、マウスでボウガンを、Freedom 2以降では弓も狙えます。Freedom Uniteには採取ポイントの表示や装備セットなど、さらに多くの機能があります。WindowsとLinuxでは、プレイ中のゲームをDiscordに表示できます。ランチャーの Settings → Profile でオフにできます。',
     'faq.q15': 'RetroAchievementsに対応していますか？', 'faq.a15': 'はい、カジュアルモードで対応しています。対象はFreedom Unite、Freedom、ポータブル 3rd、ドスのうち、RetroAchievementsに登録されている版です。ランチャーの設定（Settings）でサインインすると、プレイ中に実績が解除されます。RetroAchievementsは独立したコミュニティのプロジェクトです。'
   };
 
