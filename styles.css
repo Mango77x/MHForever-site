@@ -322,7 +322,7 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 /* ---------------------------------------------------------------- responsive */
 
 /* Between these widths the links fit only if the star button keeps its icon alone (its name stays for screen readers). */
-@media (min-width: 1261px) and (max-width: 1400px) {
+@media (min-width: 1261px) and (max-width: 1400px), (max-width: 760px) {
   .nav-end [data-i18n="nav.star"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (max-width: 1260px) {
@@ -332,13 +332,13 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .two, .hero-grid, .how, .vm { grid-template-columns: minmax(0, 1fr); }
   .head { position: static; }
   .launcher, .hero-visual { max-width: 640px; }
+  .hero { overflow-x: clip; } /* the glow behind the trailer is wider than a narrow page */
   .hero-visual { order: -1; width: 100%; } /* the trailer opens the page */
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .nav-in { gap: 10px; }
   .nav-end { gap: 8px; }
-  .nav-end .btn.small span { display: none; }
   .nav-end .discord-nav { display: none; } /* the hero has the same button right below */
   .nav-end .btn.small { padding: 0 12px; }
   .seg button { min-width: 36px; padding: 0 8px; }
@@ -352,6 +352,12 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .l-btn { width: 32px; height: 32px; }
   .l-main { padding: 10px; }
   .faq details p, .vers { padding-right: 4px; }
+}
+
+@media (max-width: 400px) {
+  .nav-end [href$="/MHForever"] { display: none; } /* small phones: the hero links to GitHub too */
+  .nav-end .seg button { min-width: 32px; padding: 0 6px; }
+  .seg.wide button { min-width: 0; padding: 0 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
