@@ -14,9 +14,9 @@
     'hero.h1': 'Los Monster Hunter clásicos, ejecutándose de forma nativa en PC y Android.',
     'hero.sub': 'Las consolas se quedan atrás. Las grandes cacerías, no. MHForever las trae al hardware actual, listas para la próxima generación de cazadores.',
     'hero.cta1': 'Descargar para Windows', 'hero.cta2': 'Ver en GitHub', 'hero.kofi': 'Apoyar MHForever',
-    'hero.chip1': 'Seis juegos jugables', 'hero.chip2': 'Windows · Linux · Android', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
+    'hero.chip1': 'Siete juegos jugables', 'hero.chip2': 'Windows · Linux · Android', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
     'hero.note': 'Necesitas tu propia copia del juego. No se incluye ni se descarga ningún archivo del juego.',
-    'mock.home': 'Inicio', 'mock.welcome': 'Bienvenido', 'mock.h': 'Trae tu juego.',
+    'mock.home': 'Inicio', 'mock.h': 'Trae tu juego.',
     'mock.p': 'Añade tu propia copia y juégala de forma nativa en PC.', 'mock.add': 'Añadir mi copia',
     'mock.unzipped': 'Descomprimido', 'mock.s1': 'Descomprime donde quieras y abre MHForever.exe.',
     'mock.chosen': 'Elegida', 'mock.s3h': 'Comprobando tu copia', 'mock.c1': 'Imagen de disco comprobada',
@@ -47,25 +47,22 @@
     'hero.cta1l': 'Descargar para Linux', 'hero.cta1a': 'Descargar para Android', 'live.alta': 'Descarga para Android', 'live.altl': 'Descarga para Linux', 'live.altw': 'Descarga para Windows', 'rm.j': 'Versiones para Windows, Linux y Android', 'rm.h2': 'Más juegos de la saga, en PSP y más allá',
     'rm.done': 'Hecho', 'rm.now': 'En curso', 'rm.plan': 'Planeado',
     'faq.h': 'Preguntas', 'faq.p': 'Respuestas cortas a lo que más se pregunta.',
-    'faq.q1': '¿Necesito tener el juego?', 'faq.a1': 'Sí. MHForever requiere tu propia copia legítima de Freedom Unite (o Portable 2nd G), de Monster Hunter Freedom (o Portable), de Monster Hunter Freedom 2, de Monster Hunter Portable 3rd, de Monster Hunter 2 (Dos) de 3 Ultimate o de 4 Ultimate (o 4G). No se incluye ni se descarga ningún recurso del juego.',
-    'faq.q2': '¿Qué versión funciona?', 'faq.a2': 'Freedom Unite para PSP en sus ediciones europea (ULES01213), norteamericana (ULUS10391) y japonesa (Monster Hunter Portable 2nd G, ULJM05500). La edición japonesa también funciona con el parche FUComplete. También funciona Monster Hunter Freedom (MHF1) en sus ediciones europea (ULES00318), norteamericana (ULUS10084) y japonesa (Monster Hunter Portable, ULJM05066), incluido el parche Freedom DX v1.8.6, y Monster Hunter Freedom 2 en sus ediciones europea (ULES00851) y norteamericana (ULUS10266), y Monster Hunter Portable 3rd en su edición japonesa (ULJM05800) y en su HD Ver. (NPJB40001, como imagen de disco de PSP), tal cual o con el parche de fans en inglés. También funcionan 4 Ultimate (3DS) en sus ediciones europea (CTR-P-BFGP) y norteamericana (CTR-P-BFGE), versión 1.0 o con la actualización oficial 1.1, y Monster Hunter 4G, su edición japonesa (CTR-P-BFGJ, el cartucho Rev 1), desde una imagen descifrada del cartucho; y Monster Hunter 2 (Dos, PlayStation 2) en su edición japonesa (SLPM-66280, versión 1.04), tal cual desde la 0.24.1 o con el parche de fans en inglés; y 3 Ultimate (3DS) en sus ediciones europea (CTR-P-AMHP) y norteamericana (CTR-P-AMHE), desde una imagen descifrada del cartucho. En un PC, Dos necesita un procesador con AVX2 (Intel desde 2013, AMD desde 2015). Puedes añadir varias copias y elegir cuál jugar en la Biblioteca.',
-    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El programa del juego se recompila a código nativo y los servicios del sistema de la consola se reimplementan. Obtienes un programa normal de Windows, Linux o Android.',
-    'faq.q4': '¿Es legal?', 'faq.a4': 'MHForever no contiene código ni recursos de Capcom, Sony ni Nintendo y te pide usar tu propia copia. No está afiliado a Capcom, Sony ni Nintendo. Esto no es asesoramiento legal y las leyes cambian según el país.',
-    'faq.q5': '¿Puedo jugar en línea con amigos?', 'faq.a5': 'Sí, en todos los juegos de PSP: Freedom Unite, Freedom, Freedom 2 y Portable 3rd. En el launcher, abre Settings → Online y elige un servidor: puedes encontrarte con otros jugadores en la Sala de Reunión y salir de misión, también con usuarios de PPSSPP. Puedes añadir amigos por código, ver quién está conectado, enviar invitaciones, unirte con un clic y usar salas privadas con código. Los demás jugadores nunca ven tu dirección. Dos, 3 Ultimate, 4 Ultimate y 4G son sin conexión.',
-    'faq.q6': '¿Funciona en Linux o en Steam Deck?', 'faq.a6': 'Linux sí: desde la 0.4.1 hay una descarga para Linux junto a la de Windows (necesita GTK 3, que casi cualquier escritorio tiene, y se compila en Ubuntu 24.04, así que distribuciones muy antiguas pueden no ejecutarla). El archivo incluye WebKitGTK, así que el launcher también se abre en Steam Deck (SteamOS) sin instalar nada. Se prueba en el propio sistema de SteamOS en el CI y varios jugadores reportan que funciona, pero los mantenedores no tienen una Deck para probarlo. Los reportes son bienvenidos.',
-    'faq.q14': '¿Funciona en Android?', 'faq.a14': 'Sí: Freedom Unite, Freedom, Freedom 2, Portable 3rd, Dos, 3 Ultimate, 4 Ultimate y 4G, en móviles, tablets y consolas portátiles ARM de 64 bits con Android 8 o posterior, con controles táctiles o con mando. Descarga el .apk en tu dispositivo, ábrelo, permite que tu navegador instale apps y añade tu propia .iso. 3 Ultimate, 4 Ultimate y 4G piden un buen móvil. Se ha probado en un emulador y en pocos dispositivos reales, así que cuéntanos cómo va en el tuyo en Discord o en GitHub.',
-    'faq.q7': '¿Cómo reporto un fallo?', 'faq.a7': 'Abre una issue en GitHub con tu versión y lo que pasó, o pregunta en el Discord. Los reportes son bienvenidos.',
-    'faq.q8': '¿Perderé mis partidas al actualizar?', 'faq.a8': 'No. Las partidas se guardan en Documents\\MHForever\\saves (en Linux, ~/.local/share/MHForever/saves) y tus ajustes en %APPDATA%\\MHForever, fuera de la carpeta del programa, así que actualizar nunca los toca. Desde la 0.7 el launcher se actualiza solo con un clic. En Android, actualizar conserva tus partidas, pero desinstalar la app las borra: Back up saves, en los Ajustes del juego (Game settings), las copia fuera.',
-    'faq.q9': '¿Puedo usar partidas de una PSP real o de PPSSPP?', 'faq.a9': 'Sí, de tu propia versión del juego (una partida europea funciona con la edición europea y una norteamericana con la norteamericana). En los Ajustes del juego del launcher (Game settings), en Saves, elige la carpeta que las contiene. Tu partida actual se guarda en una copia de seguridad. Las partidas de MHForever también se cargan en PPSSPP. En una PSP real no está garantizado.',
-    'faq.q11': '¿Puedo cambiar los gráficos o el sonido mientras juego?', 'faq.a11': 'Sí. Pulsa Escape en el juego (Atrás en Android) y se abre un menú encima (los juegos de PSP siguen en marcha; Dos, 3 Ultimate, 4 Ultimate y 4G se pausan) donde cambias el volumen, la resolución (hasta 10×), los fotogramas (de 30 a 180) y la pantalla completa sin reiniciar.',
+    'faq.q1': '¿Necesito tener el juego?', 'faq.a1': 'Sí, una copia tuya. MHForever no incluye ni descarga archivos de los juegos.',
+    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El código del juego se traduce a un programa normal de Windows, Linux o Android que lo ejecuta directamente.',
+    'faq.q2': '¿Qué versiones funcionan?', 'faq.a2': 'También funcionan Freedom DX, FUComplete y los parches de fans en inglés. Los juegos de 3DS necesitan una imagen descifrada del cartucho (.cci), y Dos, un procesador con AVX2 (Intel desde 2013, AMD desde 2015).',
+    'faq.q6': '¿Funciona en Linux, Steam Deck y Android?', 'faq.a6': 'Sí. La descarga de Linux también se abre en Steam Deck, sin instalar nada. En Android necesitas la versión 8 o posterior en un dispositivo ARM de 64 bits, y un buen móvil para los juegos de 3DS; se juega con controles táctiles o con mando. No tenemos una Deck y probamos Android sobre todo en un emulador, así que cuéntanos cómo te va.',
+    'faq.q5': '¿Puedo jugar en línea con amigos?', 'faq.a5': 'Sí, en los cuatro juegos de PSP, y también con jugadores de PPSSPP. Abre Settings → Online, elige el servidor más cercano y quedad en la Sala de Reunión. Puedes añadir amigos por código, invitarlos o abrir una sala privada. Dos y los juegos de 3DS son sin conexión.',
+    'faq.q16': '¿Qué añade a los juegos originales?', 'faq.a16': 'Más resolución, hasta 180 fps, pantalla panorámica, cámara analógica y controles a tu gusto, en todos los juegos. Los de PSP tienen además extras como recolectar manteniendo el botón, un indicador de afilado y transiciones rápidas. Todo es opcional, y con Escape (Atrás en Android) abres los ajustes mientras juegas.',
+    'faq.q13': '¿Puedo usar mods y packs de texturas HD?', 'faq.a13': 'Sí, en todos los juegos. Se añaden en los ajustes del juego: un mod puede ser un .zip, un .rar o una carpeta. Funcionan los packs de texturas hechos para PPSSPP, como KHD, y en Dos los de PCSX2. No se incluye ninguno.',
+    'faq.q8': '¿Qué pasa con mis partidas?', 'faq.a8': 'Actualizar nunca las toca. También puedes traer partidas de una PSP o de PPSSPP, de la misma versión regional del juego, en Game settings → Saves. En Android, desinstalar la app las borra: antes, cópialas fuera con Back up saves.',
+    'faq.q15': '¿Es compatible con RetroAchievements?', 'faq.a15': 'Sí, en modo casual, en Freedom Unite, Freedom, Portable 3rd y Dos, con las copias que RetroAchievements reconoce. Inicia sesión en los ajustes del launcher. RetroAchievements es un proyecto independiente de la comunidad.',
+    'faq.q4': '¿Es legal?', 'faq.a4': 'MHForever no contiene código ni recursos de Capcom, Sony ni Nintendo, y usas tu propia copia. No está afiliado a ninguna de ellas. Esto no es asesoramiento legal y las leyes cambian según el país.',
+    'faq.q7': '¿Cómo reporto un fallo?', 'faq.a7': 'Abre una issue en GitHub con tu versión y lo que pasó, o pregunta en Discord.',
+    'faq.more': 'Ediciones y códigos exactos en GitHub', 'trailer.play': 'Ver el tráiler',
     'end.discord': 'Únete al Discord',
     'end.h': '¿Listo para cazar?', 'end.p': 'Descarga el launcher, añade tu propia copia y pulsa Jugar.',
     'foot.legal': 'MHForever es un proyecto de fans no oficial. No está afiliado, respaldado ni patrocinado por Capcom, Sony ni Nintendo. Monster Hunter es una marca de su propietario y se usa aquí solo para describir con qué juegos funciona el proyecto.',
     'rm.o': 'Freedom Unite, Freedom, Freedom 2 y Portable 3rd jugables', 'rm.r': '3 Ultimate, 4 Ultimate y 4G (3DS) jugables', 'rm.d': 'Dos (PlayStation 2) jugable, en japonés o con el parche en inglés', 'rm.m': 'Mods y packs de texturas HD en todos los juegos',
-    'faq.q13': '¿Puedo usar packs de texturas HD?',
-    'faq.a13': 'Sí, desde la 0.8.2. Funcionan los packs hechos para PPSSPP (una carpeta con un textures.ini e imágenes PNG o KTX2), como KHD. Descarga uno, descomprímelo y elige su carpeta en los Ajustes del juego del launcher (Game settings → Texture pack): el launcher te muestra lo que tiene para tu edición y después lo copia o lo usa donde está. No se incluye ningún pack.',
-    'faq.q16': '¿Qué añade a los juegos originales?', 'faq.a16': 'Todo es opcional. Todos los juegos tienen resoluciones más altas, pantalla panorámica, cámara analógica y controles que puedes asignar arma por arma. Desde la 0.23.0, todos los juegos de PSP tienen además recolectar manteniendo el botón, un indicador de afilado, la caja de suministros rápida, transiciones rápidas y la opción de saltar la intro, y con la cámara de ratón activada, el ratón apunta las ballestas y, desde Freedom 2, también los arcos. Freedom Unite tiene más, como indicadores de recolección y conjuntos de equipo. Todos los juegos admiten mods y packs de texturas HD: para un mod, añade un .zip, un .rar o una carpeta en los ajustes del juego. En Windows y Linux, Discord puede mostrar a qué juego estás jugando; se desactiva en el launcher, en Settings → Profile.',
-    'faq.q15': '¿Es compatible con RetroAchievements?', 'faq.a15': 'Sí, en modo casual, en Freedom Unite, Freedom, Portable 3rd y Dos, con las copias que RetroAchievements reconoce. Inicia sesión en los ajustes del launcher (Settings) y los logros se desbloquean mientras juegas. RetroAchievements es un proyecto independiente de la comunidad.'
   };
 
   var JA = {
@@ -74,9 +71,9 @@
     'hero.h1': '往年のモンスターハンターを、PCとAndroidでネイティブに。',
     'hero.sub': 'ハードは時代とともに去っても、名作の狩りは色あせない。MHForeverが現代の環境によみがえらせ、次の世代のハンターへつなぎます。',
     'hero.cta1': 'Windows版をダウンロード', 'hero.cta2': 'GitHubで見る', 'hero.kofi': 'MHForeverを支援',
-    'hero.chip1': '6作品がプレイ可能', 'hero.chip2': 'Windows ・ Linux ・ Android', 'hero.chip5': 'オンラインマルチプレイ', 'hero.chip3': 'GitHubの最新リリース',
+    'hero.chip1': '7作品がプレイ可能', 'hero.chip2': 'Windows ・ Linux ・ Android', 'hero.chip5': 'オンラインマルチプレイ', 'hero.chip3': 'GitHubの最新リリース',
     'hero.note': 'ご自身で入手したゲームのコピーが必要です。ゲームのファイルは同梱されず、ダウンロードもされません。',
-    'mock.home': 'ホーム', 'mock.welcome': 'ようこそ', 'mock.h': 'ゲームを持ち込もう。',
+    'mock.home': 'ホーム', 'mock.h': 'ゲームを持ち込もう。',
     'mock.p': 'お手持ちのコピーを追加して、PCでネイティブに遊べます。', 'mock.add': 'コピーを追加',
     'mock.unzipped': '展開済み', 'mock.s1': '好きな場所に展開して、MHForever.exe を開きます。',
     'mock.chosen': '選択済み', 'mock.s3h': 'コピーを確認中', 'mock.c1': 'ディスクイメージを確認しました',
@@ -107,25 +104,22 @@
     'hero.cta1l': 'Linux版をダウンロード', 'hero.cta1a': 'Android版をダウンロード', 'live.alta': 'Android版', 'live.altl': 'Linux版', 'live.altw': 'Windows版', 'rm.j': 'Windows版、Linux版、Android版のリリース', 'rm.h2': 'シリーズのほかのゲーム（PSPとその先へ）',
     'rm.done': '完了', 'rm.now': '取り組み中', 'rm.plan': '予定',
     'faq.h': 'よくある質問', 'faq.p': 'よく聞かれることへの短い答えです。',
-    'faq.q1': 'ゲームを持っている必要がありますか？', 'faq.a1': 'はい。Freedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（またはポータブル）、Monster Hunter Freedom 2、モンスターハンターポータブル 3rd、モンスターハンター2（ドス）、3 Ultimate、または4 Ultimate（またはMH4G）の正規コピーが必要です。ゲームデータは同梱もダウンロードもされません。',
-    'faq.q2': 'どのバージョンで動きますか？', 'faq.a2': 'Freedom Uniteは欧州版（ULES01213）、北米版（ULUS10391）、日本版（Monster Hunter Portable 2nd G、ULJM05500）に対応しています。日本版はFUCompleteパッチを当てても動作します。さらにMonster Hunter Freedom（MHF1）の欧州版（ULES00318）、北米版（ULUS10084）、日本版（モンスターハンターポータブル、ULJM05066）とFreedom DX v1.8.6パッチ、Monster Hunter Freedom 2の欧州版（ULES00851）と北米版（ULUS10266）、モンスターハンターポータブル 3rdの日本版（ULJM05800）とHD Ver.（NPJB40001、PSPのディスクイメージ）（どちらもそのままでも英語化パッチ適用版でも可）にも対応しています。また、4 Ultimate（3DS）の欧州版（CTR-P-BFGP）と北米版（CTR-P-BFGE）のバージョン1.0または公式の1.1アップデート適用版、および日本版のモンスターハンター4G（CTR-P-BFGJ、Rev 1カートリッジ）にも、復号済みのカートリッジイメージで対応しています。さらに、モンスターハンター2（ドス、PlayStation 2）の日本版（SLPM-66280、バージョン1.04）にも、英語化パッチ適用版と、0.24.1からはそのままの日本語版で対応しています。3 Ultimate（3DS）の欧州版（CTR-P-AMHP）と北米版（CTR-P-AMHE）にも、復号済みのカートリッジイメージで対応しています。PCでは、ドスにAVX2対応のプロセッサー（Intelは2013年以降、AMDは2015年以降）が必要です。複数のコピーを追加し、ライブラリから選択できます。',
-    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのプログラムをネイティブコードに再コンパイルし、本体のシステム機能を再実装しています。通常のWindows・Linux・Androidプログラムとして動きます。',
-    'faq.q4': '合法ですか？', 'faq.a4': 'MHForeverにはCapcom、Sony、Nintendoのコードやデータは含まれず、ご自身のコピーを使う前提です。Capcom、Sony、Nintendoとは無関係です。これは法的助言ではなく、法律は国によって異なります。',
-    'faq.q5': 'フレンドとオンラインで遊べますか？', 'faq.a5': 'はい、PSPの全作品（Freedom Unite、Freedom、Freedom 2、ポータブル 3rd）で遊べます。ランチャーで Settings → Online を開いてサーバーを選ぶと、ゲーム内の集会所でほかのプレイヤーやPPSSPPのプレイヤーとクエストに行けます。フレンドコード、招待、ワンクリック参加、コード付きプライベートルームも利用できます。ほかのプレイヤーにあなたのアドレスが見えることはありません。ドス、3 Ultimate、4 Ultimate、MH4Gはオフライン専用です。',
-    'faq.q6': 'LinuxやSteam Deckで動きますか？', 'faq.a6': 'Linux、はい。0.4.1からWindows版と並んでLinux版を配布しています（ほとんどのデスクトップにあるGTK 3が必要で、Ubuntu 24.04でビルドしているため、非常に古いディストリビューションでは動かない場合があります）。アーカイブにWebKitGTKが含まれているため、Steam Deck（SteamOS）でも何もインストールせずにランチャーが開きます。CIでSteamOS自体のシステム上でテストしており、動いたという報告もプレイヤーから届いていますが、開発者はDeckを持っていません。報告を歓迎します。',
-    'faq.q14': 'Androidで動きますか？', 'faq.a14': 'はい。Freedom Unite、Freedom、Freedom 2、モンスターハンターポータブル 3rd、ドス、3 Ultimate、4 Ultimate、MH4Gを、Android 8以降の64ビットARMスマートフォン、タブレット、携帯ゲーム機で、タッチ操作またはコントローラーで遊べます。端末で .apk をダウンロードして開き、ブラウザーによるアプリのインストールを許可してから、お手持ちの .iso を追加してください。3 Ultimate、4 Ultimate、MH4Gには高性能な端末が必要です。エミュレーターでテストしていますが、実機での確認はまだ少ないため、DiscordやGitHubでの報告をお待ちしています。',
-    'faq.q7': '不具合はどう報告すればいいですか？', 'faq.a7': 'バージョンと状況を添えて、GitHubでissueを開くか、Discordで質問してください。報告をお待ちしています。',
-    'faq.q8': 'アップデートするとセーブデータは消えますか？', 'faq.a8': 'いいえ。セーブデータは Documents\\MHForever\\saves（Linuxでは ~/.local/share/MHForever/saves）に、設定は %APPDATA%\\MHForever に保存され、プログラムのフォルダの外にあるため、アップデートしても影響を受けません。0.7からランチャーはワンクリックで自動アップデートします。Androidでは、アップデートしてもセーブデータは残りますが、アプリをアンインストールすると消えます。ゲーム設定（Game settings）の Back up saves で外部にコピーできます。',
-    'faq.q9': '実機PSPやPPSSPPのセーブデータは使えますか？', 'faq.a9': 'はい、お手持ちと同じバージョンのゲームのものなら使えます（欧州版のセーブは欧州版、北米版のセーブは北米版で）。ランチャーのゲーム設定（Game settings）の Saves で、セーブデータのあるフォルダーを選んでください。いまのセーブデータはバックアップフォルダーに残ります。MHForeverのセーブデータはPPSSPPでも読み込めます。実機PSPで読み込めるかどうかは保証できません。',
-    'faq.q11': 'プレイ中に画質や音量を変えられますか？', 'faq.a11': 'はい。ゲーム中にEsc（Androidでは戻る）を押すとメニューが開き（PSPの作品は動いたまま、ドス、3 Ultimate、4 Ultimate、MH4Gは一時停止します）、音量、解像度（最大10倍）、フレームレート（30〜180）、フルスクリーンを再起動なしで変更できます。',
+    'faq.q1': 'ゲームを持っている必要がありますか？', 'faq.a1': 'はい、ご自身のコピーが必要です。ゲームのファイルは同梱もダウンロードもされません。',
+    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのコードを通常のWindows・Linux・Androidプログラムに変換し、直接動かします。',
+    'faq.q2': 'どのバージョンで動きますか？', 'faq.a2': 'Freedom DX、FUComplete、英語化パッチにも対応しています。3DSの作品には復号済みのカートリッジイメージ（.cci）が、ドスにはAVX2対応のプロセッサー（Intelは2013年以降、AMDは2015年以降）が必要です。',
+    'faq.q6': 'Linux、Steam Deck、Androidで動きますか？', 'faq.a6': 'はい。Linux版はSteam Deckでも何もインストールせずに開きます。AndroidはAndroid 8以降の64ビットARM端末が必要で、3DSの作品には高性能な端末が必要です。タッチ操作でもコントローラーでも遊べます。開発者はDeckを持っておらず、Androidも主にエミュレーターでテストしているため、お使いの端末での報告をお待ちしています。',
+    'faq.q5': 'フレンドとオンラインで遊べますか？', 'faq.a5': 'はい、PSPの4作品で遊べます。PPSSPPのプレイヤーとも一緒に遊べます。Settings → Online でいちばん近いサーバーを選び、集会所で合流してください。コードでのフレンド追加、招待、プライベートルームも使えます。ドスと3DSの作品はオフライン専用です。',
+    'faq.q16': 'オリジナルのゲームに何が追加されますか？', 'faq.a16': '全作品で、高解像度、最大180fps、ワイドスクリーン、アナログカメラ、操作の割り当て変更が使えます。PSPの作品には、長押しでの採取、斬れ味ゲージ、画面切り替えの高速化などもあります。すべて任意で、プレイ中にEsc（Androidでは戻る）で設定を開けます。',
+    'faq.q13': 'MODやHDテクスチャパックは使えますか？', 'faq.a13': 'はい、全作品で使えます。ゲームの設定で追加してください。MODは .zip、.rar、フォルダーのどれでもかまいません。テクスチャパックは、KHDなどPPSSPP向けのもの、ドスではPCSX2向けのものに対応しています。どれも同梱されていません。',
+    'faq.q8': 'セーブデータはどうなりますか？', 'faq.a8': 'アップデートしても影響を受けません。同じ地域版のものなら、PSPやPPSSPPのセーブデータも Game settings → Saves で取り込めます。Androidではアプリをアンインストールすると消えるため、先に Back up saves で外部にコピーしてください。',
+    'faq.q15': 'RetroAchievementsに対応していますか？', 'faq.a15': 'はい、カジュアルモードで対応しています。対象はFreedom Unite、Freedom、ポータブル 3rd、ドスのうち、RetroAchievementsに登録されている版です。ランチャーの設定からサインインしてください。RetroAchievementsは独立したコミュニティのプロジェクトです。',
+    'faq.q4': '合法ですか？', 'faq.a4': 'MHForeverにはCapcom、Sony、Nintendoのコードやデータは含まれず、ご自身のコピーを使います。各社とは無関係です。これは法的助言ではなく、法律は国によって異なります。',
+    'faq.q7': '不具合はどう報告すればいいですか？', 'faq.a7': 'バージョンと状況を添えてGitHubでissueを開くか、Discordで質問してください。',
+    'faq.more': '対応する版とコードの一覧（GitHub）', 'trailer.play': 'トレーラーを見る',
     'end.discord': 'Discordに参加',
     'end.h': '狩りの準備はできましたか？', 'end.p': 'ランチャーをダウンロードし、お手持ちのコピーを追加して、プレイを押すだけです。',
     'foot.legal': 'MHForeverは非公式のファンプロジェクトです。Capcom、Sony、Nintendoとは提携・承認・後援の関係にありません。Monster Hunterは各権利者の商標であり、このプロジェクトが対応するゲームを説明する目的でのみ使用しています。',
     'rm.o': 'Freedom Unite、Freedom、Freedom 2、ポータブル 3rdに対応', 'rm.r': '3 Ultimate、4 Ultimate、MH4G（3DS）に対応', 'rm.d': 'ドス（PlayStation 2、日本語版と英語化パッチ適用版）に対応', 'rm.m': '全作品でMODとHDテクスチャパックに対応',
-    'faq.q13': 'HDテクスチャパックは使えますか？',
-    'faq.a13': 'はい、0.8.2から使えます。PPSSPP向けに作られたパック（textures.iniとPNGまたはKTX2画像の入ったフォルダー）、たとえばKHDに対応しています。ダウンロードして展開し、ランチャーのゲーム設定（Game settings → Texture pack）でフォルダーを選んでください。お使いの版向けの内容が表示され、コピーするかその場所のまま使うかを選べます。パックは同梱されていません。',
-    'faq.q16': 'オリジナルのゲームに何が追加されますか？', 'faq.a16': 'すべて任意の設定です。全作品で高解像度、ワイドスクリーン、アナログカメラ、武器ごとの操作割り当てが使えます。0.23.0からは、PSPの全作品で、長押しでの採取、斬れ味ゲージ、支給品ボックスの高速化、画面切り替えの高速化、オープニングのスキップも使えます。マウスカメラをオンにすると、マウスでボウガンを、Freedom 2以降では弓も狙えます。Freedom Uniteには採取ポイントの表示や装備セットなど、さらに多くの機能があります。全作品でMODとHDテクスチャパックも使えます。MODは、ゲームの設定（Game settings）で .zip、.rar、またはフォルダーを追加してください。WindowsとLinuxでは、プレイ中のゲームをDiscordに表示できます。ランチャーの Settings → Profile でオフにできます。',
-    'faq.q15': 'RetroAchievementsに対応していますか？', 'faq.a15': 'はい、カジュアルモードで対応しています。対象はFreedom Unite、Freedom、ポータブル 3rd、ドスのうち、RetroAchievementsに登録されている版です。ランチャーの設定（Settings）でサインインすると、プレイ中に実績が解除されます。RetroAchievementsは独立したコミュニティのプロジェクトです。'
   };
 
   var DICT = { es: ES, ja: JA };
@@ -189,6 +183,24 @@
         g.style.setProperty('--rx', (0.5 - ((e.clientY - r.top) / r.height)) * 14 + 'deg');
       });
       g.addEventListener('pointerleave', function () { g.style.removeProperty('--rx'); g.style.removeProperty('--ry'); });
+    });
+  }
+
+  /* ------------------------------------------------------------ trailer: YouTube loads only when it is played; without this script it is a link */
+
+  var trailer = document.querySelector('#trailer a');
+  if (trailer) {
+    trailer.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      var f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + trailer.getAttribute('data-yt') + '?autoplay=1&rel=0&playsinline=1&hl=' + lang;
+      f.title = 'MHForever trailer';
+      f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      trailer.parentNode.replaceChild(f, trailer);
+      f.focus();
     });
   }
 
