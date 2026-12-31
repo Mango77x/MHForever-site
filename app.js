@@ -11,10 +11,10 @@
   var ES = {
     'nav.project': 'Proyecto', 'nav.games': 'Juegos', 'nav.how': 'Cómo funciona', 'nav.fps': 'Fotogramas', 'nav.status': 'Actividad',
     'nav.roadmap': 'Hoja de ruta', 'nav.faq': 'Preguntas', 'nav.star': 'Estrella en GitHub',
-    'hero.h1': 'Los Monster Hunter clásicos, ejecutándose de forma nativa en PC y Android.',
+    'hero.h1': 'Los Monster Hunter clásicos, ejecutándose de forma nativa en PC, Mac y Android.',
     'hero.sub': 'Las consolas se quedan atrás. Las grandes cacerías, no. MHForever las trae al hardware actual, listas para la próxima generación de cazadores.',
     'hero.cta1': 'Descargar para Windows', 'hero.cta2': 'Ver en GitHub', 'hero.kofi': 'Apoyar MHForever',
-    'hero.chip1': 'Siete juegos jugables', 'hero.chip2': 'Windows · Linux · Android', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
+    'hero.chip1': 'Siete juegos jugables', 'hero.chip2': 'Windows · Linux · macOS · Android', 'hero.chip5': 'Multijugador en línea', 'hero.chip3': 'Última versión en GitHub',
     'hero.note': 'Necesitas tu propia copia del juego. No se incluye ni se descarga ningún archivo del juego.',
     'mock.home': 'Inicio', 'mock.h': 'Trae tu juego.',
     'mock.p': 'Añade tu propia copia y juégala de forma nativa en PC.', 'mock.add': 'Añadir mi copia',
@@ -23,14 +23,14 @@
     'mock.c2': 'Juego preparado en este PC', 'mock.c3': 'No se sube nada', 'mock.s4p': 'Edición europea, ULES01213',
     'mock.play': 'Jugar',
     'what.h': 'Un programa nativo, no un emulador',
-    'what.p': 'El código del juego se traduce de antemano a código nativo y los servicios del sistema de la consola se reimplementan. El resultado es un programa normal de Windows, Linux o Android que ejecuta el juego directamente, con un launcher moderno alrededor.',
+    'what.p': 'El código del juego se traduce de antemano a código nativo y los servicios del sistema de la consola se reimplementan. El resultado es un programa normal de Windows, Linux, macOS o Android que ejecuta el juego directamente, con un launcher moderno alrededor.',
     'what.r1h': 'Nativo, no emulado',
     'what.r1p': 'No hay ningún emulador en medio. Por eso son prácticas las resoluciones altas y cualquier mando. El multijugador en línea funciona en todos los juegos de PSP: Freedom Unite, Freedom, Freedom 2 y Portable 3rd.',
     'what.r2h': 'Tu copia, tus archivos',
     'what.r2p': 'MHForever nunca incluye ni descarga recursos del juego. Todo se lee de la imagen de disco que tú aportas, y tus partidas guardadas se quedan en tu dispositivo.',
     'how.h': 'De tu imagen de disco a jugar', 'how.p': 'Cuatro pasos, todos dentro del launcher. Sin herramientas de desarrollo.',
-    'how.s1h': 'Descarga y descomprime', 'how.s1p': 'Baja de la página de Releases el archivo de tu sistema (zip para Windows, tar.gz para Linux) y descomprímelo donde quieras. En Android, abre el .apk y permite que tu navegador instale apps.',
-    'how.s2h': 'Añade tu copia', 'how.s2p': 'Abre MHForever y elige tu propio .iso de Freedom Unite (o de Portable 2nd G), de Monster Hunter Freedom (MHF1, Monster Hunter Portable en Japón), de Monster Hunter Freedom 2 o de Monster Hunter Portable 3rd (japonés, tal cual o con el parche de fans en inglés). Usa una imagen normal y sin comprimir de tu UMD. Para Dos (PlayStation 2), elige el .iso de tu disco: japonés, tal cual o con el parche de fans en inglés. Para 3 Ultimate, 4 Ultimate o 4G, elige una imagen .cci descifrada de tu cartucho.',
+    'how.s1h': 'Descarga y descomprime', 'how.s1p': 'Baja de la página de Releases el archivo de tu sistema (zip para Windows y Mac, tar.gz para Linux) y descomprímelo donde quieras. En Mac, muévelo a Aplicaciones y permítelo la primera vez en Ajustes del Sistema > Privacidad y seguridad > Abrir igualmente. En Android, abre el .apk y permite que tu navegador instale apps.',
+    'how.s2h': 'Añade tu copia', 'how.s2p': 'Abre MHForever y elige tu propio .iso de Freedom Unite (o de Portable 2nd G), de Monster Hunter Freedom (MHF1, Monster Hunter Portable en Japón), de Monster Hunter Freedom 2 o de Monster Hunter Portable 3rd (japonés, tal cual o con el parche de fans en inglés). Usa una imagen normal y sin comprimir de tu UMD. Para Dos (PlayStation 2), elige el .iso de tu disco: japonés, tal cual o con el parche de fans en inglés. Para 3 Ultimate, 4 Ultimate o 4G, elige una imagen .cci descifrada de tu cartucho; para 3 Ultimate de Wii U, un .wua descifrado de tu copia.',
     'how.s3h': 'Deja que lo compruebe y lo prepare', 'how.s3p': 'El launcher verifica tu copia y prepara en tu dispositivo lo que el juego necesita. También puede guardar una copia de la imagen en su propia carpeta.',
     'how.s4h': 'Pulsa Jugar', 'how.s4p': 'Los mandos funcionan sin configurar y hay teclas por defecto para teclado. También puedes asignar cada acción de tu cazador, arma por arma. En Android hay además controles táctiles.',
     'fps.h': 'Más fluido que el original',
@@ -44,11 +44,11 @@
     'rm.h': 'Hoja de ruta', 'rm.p': 'Lo que está hecho y lo que viene después. El tablero completo está en Trello y se mantiene al día.',
     'rm.link': 'Ver la hoja de ruta pública',
     'rm.a': 'Runtime de PSP y recompilador',
-    'hero.cta1l': 'Descargar para Linux', 'hero.cta1a': 'Descargar para Android', 'live.alta': 'Descarga para Android', 'live.altl': 'Descarga para Linux', 'live.altw': 'Descarga para Windows', 'rm.j': 'Versiones para Windows, Linux y Android', 'rm.h2': 'Más juegos de la saga, en PSP y más allá',
+    'hero.cta1l': 'Descargar para Linux', 'hero.cta1a': 'Descargar para Android', 'hero.cta1m': 'Descargar para Mac', 'live.altm': 'Descarga para Mac', 'live.alta': 'Descarga para Android', 'live.altl': 'Descarga para Linux', 'live.altw': 'Descarga para Windows', 'rm.j': 'Versiones para Windows, Linux, macOS y Android', 'rm.h2': 'Más juegos de la saga, en PSP y más allá',
     'rm.done': 'Hecho', 'rm.now': 'En curso', 'rm.plan': 'Planeado',
     'faq.h': 'Preguntas', 'faq.p': 'Respuestas cortas a lo que más se pregunta.',
     'faq.q1': '¿Necesito tener el juego?', 'faq.a1': 'Sí, una copia tuya. MHForever no incluye ni descarga archivos de los juegos.',
-    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El código del juego se traduce a un programa normal de Windows, Linux o Android que lo ejecuta directamente.',
+    'faq.q3': '¿Es un emulador?', 'faq.a3': 'No. El código del juego se traduce a un programa normal de Windows, Linux, macOS o Android que lo ejecuta directamente.',
     'faq.q2': '¿Qué versiones funcionan?', 'faq.a2': 'También funcionan Freedom DX, FUComplete y los parches de fans en inglés. Los juegos de 3DS necesitan una imagen descifrada del cartucho (.cci), y Dos, un procesador con AVX2 (Intel desde 2013, AMD desde 2015).',
     'faq.q6': '¿Funciona en Linux, Steam Deck y Android?', 'faq.a6': 'Sí. La descarga de Linux también se abre en Steam Deck, sin instalar nada. En Android necesitas la versión 8 o posterior en un dispositivo ARM de 64 bits, y un buen móvil para los juegos de 3DS; se juega con controles táctiles o con mando. No tenemos una Deck y probamos Android sobre todo en un emulador, así que cuéntanos cómo te va.',
     'faq.q5': '¿Puedo jugar en línea con amigos?', 'faq.a5': 'Sí, en los cuatro juegos de PSP, y también con jugadores de PPSSPP. Abre Settings → Online, elige el servidor más cercano y quedad en la Sala de Reunión. Puedes añadir amigos por código, invitarlos, abrir una sala privada o activar el chat de la sala, en los servidores que lo permitan. Dos y los juegos de 3DS son sin conexión.',
@@ -60,10 +60,10 @@
     'faq.q4': '¿Es legal?', 'faq.a4': 'MHForever no contiene código ni recursos de Capcom, Sony ni Nintendo, y usas tu propia copia. No está afiliado a ninguna de ellas. Esto no es asesoramiento legal y las leyes cambian según el país.',
     'faq.q7': '¿Cómo reporto un fallo?', 'faq.a7': 'Abre una issue en GitHub con tu versión y lo que pasó, o pregunta en Discord.',
     'faq.g1': 'El proyecto', 'faq.g2': 'Tu copia', 'faq.g3': 'Jugar en línea', 'faq.g4': 'Jugar', 'faq.g5': 'Si algo falla',
-    'faq.q18': '¿Qué otros juegos vendrán?', 'faq.a18': 'Lo siguiente es la versión de Wii U de 3 Ultimate, y Tri está planeado. Sobre Generations Ultimate y Frontier no hay nada decidido. La hoja de ruta está en esta página.',
-    'faq.q19': '¿Hay versión para Mac?', 'faq.a19': 'Un colaborador está trabajando en ella. Todavía no hay fecha.',
+    'faq.q18': '¿Qué otros juegos vendrán?', 'faq.a18': 'Tri está planeado. Sobre Generations Ultimate y Frontier no hay nada decidido. La hoja de ruta está en esta página.',
+    'faq.q19': '¿Hay versión para Mac?', 'faq.a19': 'Sí, para Mac con Apple silicon (M1 o posterior) y macOS 13 o posterior, con todos los juegos menos el de Wii U, cuyos gráficos macOS no admite. No está registrada en Apple: la primera vez que la abras, permítela en Ajustes del Sistema > Privacidad y seguridad > Abrir igualmente.',
     'faq.q20': '¿De dónde saco los juegos?', 'faq.a20': 'De tu propio disco o cartucho, copiado con tu propia consola. No podemos compartir juegos, enlazarlos ni ayudarte a encontrarlos.',
-    'faq.q21': '¿Qué archivos acepta?', 'faq.a21': 'Para los juegos de PSP y Dos, un .iso normal. Para los de 3DS, un .cci o .3ds descifrado; el .cia solo sirve para la actualización 1.1 de 4 Ultimate, que se añade en Game settings. Para Portable 3rd HD Ver., su imagen de PSP (.iso, NPJB40001), no la de PS3.',
+    'faq.q21': '¿Qué archivos acepta?', 'faq.a21': 'Para los juegos de PSP y Dos, un .iso normal. Para los de 3DS, un .cci o .3ds descifrado; el .cia solo sirve para la actualización 1.1 de 4 Ultimate, que se añade en Game settings. Para 3 Ultimate de Wii U, un .wua descifrado. Para Portable 3rd HD Ver., su imagen de PSP (.iso, NPJB40001), no la de PS3.',
     'faq.q22': 'No reconoce mi copia. ¿Por qué?', 'faq.a22': 'Suele ser una región o versión que no es compatible, o una copia modificada antes. Prueba con una copia tuya limpia y aplica los parches después. Puede que en un emulador sí funcione, porque los emuladores no lo comprueban.',
     'faq.q23': '¿Puedo jugar a Portable 3rd en inglés?', 'faq.a23': 'Sí. Aplica el parche en inglés hecho por fans a tu copia japonesa y añade la copia parcheada al launcher. El parche no está incluido.',
     'faq.q24': '¿Cómo me junto con mis amigos?', 'faq.a24': 'En Settings → Online, elegid todos el mismo servidor y luego la misma sala pública o una privada, y quedad en la Sala de Reunión. No hace falta VPN. Todos necesitáis el mismo juego, y Freedom Unite (EU, NA) no coincide con el Portable 2nd G japonés. Los jugadores de PPSSPP pueden entrar en las salas públicas, pero no ven nuestro chat.',
@@ -79,16 +79,16 @@
     'end.discord': 'Únete al Discord',
     'end.h': '¿Listo para cazar?', 'end.p': 'Descarga el launcher, añade tu propia copia y pulsa Jugar.',
     'foot.legal': 'MHForever es un proyecto de fans no oficial. No está afiliado, respaldado ni patrocinado por Capcom, Sony ni Nintendo. Monster Hunter es una marca de su propietario y se usa aquí solo para describir con qué juegos funciona el proyecto.',
-    'rm.o': 'Freedom Unite, Freedom, Freedom 2 y Portable 3rd jugables', 'rm.r': '3 Ultimate, 4 Ultimate y 4G (3DS) jugables', 'rm.d': 'Dos (PlayStation 2) jugable, en japonés o con el parche en inglés', 'rm.m': 'Mods y packs de texturas HD en todos los juegos',
+    'rm.o': 'Freedom Unite, Freedom, Freedom 2 y Portable 3rd jugables', 'rm.r': '3 Ultimate (3DS y Wii U), 4 Ultimate y 4G (3DS) jugables', 'rm.d': 'Dos (PlayStation 2) jugable, en japonés o con el parche en inglés', 'rm.m': 'Mods y packs de texturas HD en todos los juegos',
   };
 
   var JA = {
     'nav.project': 'プロジェクト', 'nav.games': '対応ゲーム', 'nav.how': '使い方', 'nav.fps': 'フレームレート', 'nav.status': '活動',
     'nav.roadmap': 'ロードマップ', 'nav.faq': 'よくある質問', 'nav.star': 'GitHubでスター',
-    'hero.h1': '往年のモンスターハンターを、PCとAndroidでネイティブに。',
+    'hero.h1': '往年のモンスターハンターを、PC、Mac、Androidでネイティブに。',
     'hero.sub': 'ハードは時代とともに去っても、名作の狩りは色あせない。MHForeverが現代の環境によみがえらせ、次の世代のハンターへつなぎます。',
     'hero.cta1': 'Windows版をダウンロード', 'hero.cta2': 'GitHubで見る', 'hero.kofi': 'MHForeverを支援',
-    'hero.chip1': '7作品がプレイ可能', 'hero.chip2': 'Windows ・ Linux ・ Android', 'hero.chip5': 'オンラインマルチプレイ', 'hero.chip3': 'GitHubの最新リリース',
+    'hero.chip1': '7作品がプレイ可能', 'hero.chip2': 'Windows ・ Linux ・ macOS ・ Android', 'hero.chip5': 'オンラインマルチプレイ', 'hero.chip3': 'GitHubの最新リリース',
     'hero.note': 'ご自身で入手したゲームのコピーが必要です。ゲームのファイルは同梱されず、ダウンロードもされません。',
     'mock.home': 'ホーム', 'mock.h': 'ゲームを持ち込もう。',
     'mock.p': 'お手持ちのコピーを追加して、PCでネイティブに遊べます。', 'mock.add': 'コピーを追加',
@@ -97,14 +97,14 @@
     'mock.c2': 'このPCでゲームを準備しました', 'mock.c3': '何もアップロードされません', 'mock.s4p': '欧州版 ULES01213',
     'mock.play': 'プレイ',
     'what.h': 'エミュレーターではなく、ネイティブなプログラム',
-    'what.p': 'ゲームのコードは事前にネイティブコードへ変換され、本体のシステム機能は再実装されています。その結果、ゲームを直接動かす通常のWindows・Linux・Androidプログラムになり、周りには最新のランチャーが付きます。',
+    'what.p': 'ゲームのコードは事前にネイティブコードへ変換され、本体のシステム機能は再実装されています。その結果、ゲームを直接動かす通常のWindows・Linux・macOS・Androidプログラムになり、周りには最新のランチャーが付きます。',
     'what.r1h': 'エミュレーターではなくネイティブ',
     'what.r1p': 'エミュレーターを介しません。だから高解像度や好きなコントローラーを利用できます。オンラインマルチプレイは、PSPの全作品（Freedom Unite、Freedom、Freedom 2、ポータブル 3rd）で遊べます。',
     'what.r2h': 'あなたのコピー、あなたのファイル',
     'what.r2p': 'MHForeverはゲームのデータを同梱もダウンロードもしません。すべてあなたが用意したディスクイメージから読み込まれ、セーブデータもお使いの端末に残ります。',
     'how.h': 'ディスクイメージからプレイまで', 'how.p': '手順は4つ。すべてランチャーの中で完結し、開発ツールは不要です。',
-    'how.s1h': 'ダウンロードして展開', 'how.s1p': 'Releasesページからお使いの環境のファイル（Windowsはzip、Linuxはtar.gz）を入手し、好きな場所に展開します。Androidでは .apk を開き、ブラウザーによるアプリのインストールを許可します。',
-    'how.s2h': 'コピーを追加', 'how.s2p': 'MHForever を開き、お手持ちのFreedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（MHF1、日本ではモンスターハンターポータブル）、Monster Hunter Freedom 2、もしくはモンスターハンターポータブル 3rd（そのまま、または英語化パッチ適用版）の .iso を選びます。UMDから圧縮せずに吸い出した通常のイメージを使用してください。ドス（PlayStation 2）の場合は、ディスクの .iso（日本語版そのまま、または英語化パッチ適用版）を選びます。3 Ultimate、4 Ultimate、MH4Gの場合は、お手持ちのカートリッジから吸い出した復号済みの .cci を選びます。',
+    'how.s1h': 'ダウンロードして展開', 'how.s1p': 'Releasesページからお使いの環境のファイル（WindowsとMacはzip、Linuxはtar.gz）を入手し、好きな場所に展開します。Macでは「アプリケーション」に移動し、初回だけ「システム設定 > プライバシーとセキュリティ > このまま開く」で許可します。Androidでは .apk を開き、ブラウザーによるアプリのインストールを許可します。',
+    'how.s2h': 'コピーを追加', 'how.s2p': 'MHForever を開き、お手持ちのFreedom Unite（またはポータブル 2nd G）、Monster Hunter Freedom（MHF1、日本ではモンスターハンターポータブル）、Monster Hunter Freedom 2、もしくはモンスターハンターポータブル 3rd（そのまま、または英語化パッチ適用版）の .iso を選びます。UMDから圧縮せずに吸い出した通常のイメージを使用してください。ドス（PlayStation 2）の場合は、ディスクの .iso（日本語版そのまま、または英語化パッチ適用版）を選びます。3 Ultimate、4 Ultimate、MH4Gの場合は、お手持ちのカートリッジから吸い出した復号済みの .cci を選びます。Wii U版の3 Ultimateは復号済みの .wua です。',
     'how.s3h': '確認と準備を任せる', 'how.s3p': 'ランチャーがコピーを検証し、ゲームに必要なものをお使いの端末で準備します。イメージのコピーを専用フォルダに保存することもできます。',
     'how.s4h': 'プレイを押す', 'how.s4p': 'ゲームパッドは設定なしで使え、キーボードの初期設定も用意されています。ハンターの各アクションを武器ごとに割り当てることもできます。Androidではタッチ操作も使えます。',
     'fps.h': 'オリジナルよりなめらかに',
@@ -118,11 +118,11 @@
     'rm.h': 'ロードマップ', 'rm.p': '完了したことと、これからのこと。全体のボードはTrelloにあり、随時更新しています。',
     'rm.link': '公開ロードマップを見る',
     'rm.a': 'PSPランタイムとリコンパイラー',
-    'hero.cta1l': 'Linux版をダウンロード', 'hero.cta1a': 'Android版をダウンロード', 'live.alta': 'Android版', 'live.altl': 'Linux版', 'live.altw': 'Windows版', 'rm.j': 'Windows版、Linux版、Android版のリリース', 'rm.h2': 'シリーズのほかのゲーム（PSPとその先へ）',
+    'hero.cta1l': 'Linux版をダウンロード', 'hero.cta1a': 'Android版をダウンロード', 'hero.cta1m': 'Mac版をダウンロード', 'live.altm': 'Mac版', 'live.alta': 'Android版', 'live.altl': 'Linux版', 'live.altw': 'Windows版', 'rm.j': 'Windows版、Linux版、macOS版、Android版のリリース', 'rm.h2': 'シリーズのほかのゲーム（PSPとその先へ）',
     'rm.done': '完了', 'rm.now': '取り組み中', 'rm.plan': '予定',
     'faq.h': 'よくある質問', 'faq.p': 'よく聞かれることへの短い答えです。',
     'faq.q1': 'ゲームを持っている必要がありますか？', 'faq.a1': 'はい、ご自身のコピーが必要です。ゲームのファイルは同梱もダウンロードもされません。',
-    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのコードを通常のWindows・Linux・Androidプログラムに変換し、直接動かします。',
+    'faq.q3': 'エミュレーターですか？', 'faq.a3': 'いいえ。ゲームのコードを通常のWindows・Linux・macOS・Androidプログラムに変換し、直接動かします。',
     'faq.q2': 'どのバージョンで動きますか？', 'faq.a2': 'Freedom DX、FUComplete、英語化パッチにも対応しています。3DSの作品には復号済みのカートリッジイメージ（.cci）が、ドスにはAVX2対応のプロセッサー（Intelは2013年以降、AMDは2015年以降）が必要です。',
     'faq.q6': 'Linux、Steam Deck、Androidで動きますか？', 'faq.a6': 'はい。Linux版はSteam Deckでも何もインストールせずに開きます。AndroidはAndroid 8以降の64ビットARM端末が必要で、3DSの作品には高性能な端末が必要です。タッチ操作でもコントローラーでも遊べます。開発者はDeckを持っておらず、Androidも主にエミュレーターでテストしているため、お使いの端末での報告をお待ちしています。',
     'faq.q5': 'フレンドとオンラインで遊べますか？', 'faq.a5': 'はい、PSPの4作品で遊べます。PPSSPPのプレイヤーとも一緒に遊べます。Settings → Online でいちばん近いサーバーを選び、集会所で合流してください。コードでのフレンド追加、招待、プライベートルームに加え、対応サーバーでは集会所チャットも使えます。ドスと3DSの作品はオフライン専用です。',
@@ -134,10 +134,10 @@
     'faq.q4': '合法ですか？', 'faq.a4': 'MHForeverにはCapcom、Sony、Nintendoのコードやデータは含まれず、ご自身のコピーを使います。各社とは無関係です。これは法的助言ではなく、法律は国によって異なります。',
     'faq.q7': '不具合はどう報告すればいいですか？', 'faq.a7': 'バージョンと状況を添えてGitHubでissueを開くか、Discordで質問してください。',
     'faq.g1': 'プロジェクトについて', 'faq.g2': 'ゲームのコピー', 'faq.g3': 'オンラインプレイ', 'faq.g4': 'プレイについて', 'faq.g5': '困ったときは',
-    'faq.q18': '今後どの作品に対応しますか？', 'faq.a18': '次は3 UltimateのWii U版で、トライも予定しています。Generations Ultimateとフロンティアについては何も決まっていません。ロードマップはこのページにあります。',
-    'faq.q19': 'Mac版はありますか？', 'faq.a19': 'コントリビューターが開発を進めています。公開日は未定です。',
+    'faq.q18': '今後どの作品に対応しますか？', 'faq.a18': 'トライを予定しています。Generations Ultimateとフロンティアについては何も決まっていません。ロードマップはこのページにあります。',
+    'faq.q19': 'Mac版はありますか？', 'faq.a19': 'はい。Appleシリコン（M1以降）とmacOS 13以降に対応し、Wii U版以外の全作品を遊べます（Wii U版のグラフィックはmacOSが対応していません）。Appleに登録していないため、初回は「システム設定 > プライバシーとセキュリティ > このまま開く」で許可してください。',
     'faq.q20': 'ゲームはどこで入手できますか？', 'faq.a20': 'お持ちのディスクやカートリッジから、ご自身の本体でコピーしたものを使ってください。ゲームの配布やリンクの案内、入手先を探すお手伝いはできません。',
-    'faq.q21': 'どのファイル形式に対応していますか？', 'faq.a21': 'PSPの作品とドスは通常の .iso、3DSの作品は復号済みの .cci または .3ds です。.cia は4 Ultimateの更新データ1.1専用で、Game settings から追加します。ポータブル 3rd HD Ver. はPS3版ではなく、PSP形式のイメージ（.iso、NPJB40001）を使ってください。',
+    'faq.q21': 'どのファイル形式に対応していますか？', 'faq.a21': 'PSPの作品とドスは通常の .iso、3DSの作品は復号済みの .cci または .3ds です。.cia は4 Ultimateの更新データ1.1専用で、Game settings から追加します。Wii U版の3 Ultimateは復号済みの .wua です。ポータブル 3rd HD Ver. はPS3版ではなく、PSP形式のイメージ（.iso、NPJB40001）を使ってください。',
     'faq.q22': 'コピーが認識されません。なぜですか？', 'faq.a22': '多くの場合、未対応の地域版やバージョンか、すでに改変されたコピーです。ご自身の未改変のコピーで試し、パッチはそのあとに当ててください。エミュレーターはこの確認をしないため、そちらでは動くことがあります。',
     'faq.q23': 'ポータブル 3rdを英語で遊べますか？', 'faq.a23': 'はい。お持ちの日本語版にファン制作の英語化パッチを当て、そのコピーをランチャーに追加してください。パッチは同梱されていません。',
     'faq.q24': 'フレンドと合流するには？', 'faq.a24': 'Settings → Online で全員が同じサーバーを選び、同じ公開の集会所かプライベートルームに入って、集会所で合流してください。VPNは不要です。全員が同じ作品である必要があり、Freedom Unite（EU・NA）と日本版のポータブル 2nd Gは合流できません。PPSSPPのプレイヤーも公開の集会所に参加できますが、こちらのチャットは見えません。',
@@ -153,13 +153,13 @@
     'end.discord': 'Discordに参加',
     'end.h': '狩りの準備はできましたか？', 'end.p': 'ランチャーをダウンロードし、お手持ちのコピーを追加して、プレイを押すだけです。',
     'foot.legal': 'MHForeverは非公式のファンプロジェクトです。Capcom、Sony、Nintendoとは提携・承認・後援の関係にありません。Monster Hunterは各権利者の商標であり、このプロジェクトが対応するゲームを説明する目的でのみ使用しています。',
-    'rm.o': 'Freedom Unite、Freedom、Freedom 2、ポータブル 3rdに対応', 'rm.r': '3 Ultimate、4 Ultimate、MH4G（3DS）に対応', 'rm.d': 'ドス（PlayStation 2、日本語版と英語化パッチ適用版）に対応', 'rm.m': '全作品でMODとHDテクスチャパックに対応',
+    'rm.o': 'Freedom Unite、Freedom、Freedom 2、ポータブル 3rdに対応', 'rm.r': '3 Ultimate（3DS、Wii U）、4 Ultimate、MH4G（3DS）に対応', 'rm.d': 'ドス（PlayStation 2、日本語版と英語化パッチ適用版）に対応', 'rm.m': '全作品でMODとHDテクスチャパックに対応',
   };
 
   var DICT = { es: ES, ja: JA };
-  var system = /Android/i.test(navigator.userAgent) ? 'and' : /Linux|X11/i.test(navigator.userAgent) ? 'lin' : 'win';
+  var system = /Android/i.test(navigator.userAgent) ? 'and' : /Linux|X11/i.test(navigator.userAgent) ? 'lin' : /Macintosh/i.test(navigator.userAgent) ? 'mac' : 'win';
   /* The downloads sit side by side; the visitor's own system comes first, highlighted. */
-  Array.prototype.forEach.call(document.querySelectorAll('.dl-win, .dl-lin, .dl-and'), function (a) {
+  Array.prototype.forEach.call(document.querySelectorAll('.dl-win, .dl-lin, .dl-mac, .dl-and'), function (a) {
     var primary = a.classList.contains('dl-' + system);
     a.classList.toggle('primary', primary);
     a.classList.toggle('ghost', !primary);
@@ -314,7 +314,7 @@
       $('liveDate').textContent = rel.published_at ? fmtDate(rel.published_at) : '';
       var assets = rel.assets || [];
       var find = function (re) { return assets.filter(function (a) { return re.test(a.name); })[0]; };
-      var files = { win: find(/\.zip$/i), lin: find(/\.tar\.gz$/i), and: find(/\.apk$/i) };
+      var files = { win: find(/windows[^/]*\.zip$/i), mac: find(/macos[^/]*\.zip$/i), lin: find(/\.tar\.gz$/i), and: find(/\.apk$/i) };
       var asset = files[system] || files.win;
       if (asset) {
         Array.prototype.forEach.call(document.querySelectorAll('.dl-latest'), function (a) { a.href = asset.browser_download_url; });
